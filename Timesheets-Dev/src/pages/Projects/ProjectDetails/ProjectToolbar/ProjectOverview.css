@@ -1,0 +1,18 @@
+.details-list.details-item .p-datatable .p-datatable-tbody > tr > td {
+    font-size: .75em;
+}
+.overview-section{
+    padding: .75rem;
+}
+.p-card .p-card-body {
+    padding: .75rem;
+}
+.overview-grid{
+    border-radius: 6px;
+}
+.card-container .p-card-title {
+    font-size: 0.875rem; /* 14px */
+}
+.totals-grid{
+    font-size: 0.875rem; /* 14px */
+}

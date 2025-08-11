@@ -1,0 +1,141 @@
+/* Container */
+/* .timesheet-container {
+    margin: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  } */
+  .timesheets-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+  }
+  .timesheets-header h2{
+    margin: 0;
+  }
+  /* Table Styling */
+  .timesheet-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background-color: white;
+  }
+  
+  .timesheet-table th, .timesheet-table td {
+    padding: 10px;
+    text-align: right;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .timesheet-table th {
+    background-color: #f5f5f5;
+    font-weight: 600;
+  }
+  
+  /* Expand Button */
+  .expand-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 6px;
+    font-size: 13px;
+  }
+  
+  /* Indentation */
+  .level-1 td { padding-left: 20px; }
+  .level-2 td { padding-left: 40px; }
+  .level-3 td { padding-left: 60px; }
+  
+  /* Summary Row */
+  .summary-row {
+    background-color: #f0f3f7;
+    font-weight: bold;
+  }
+  
+  /* Indent placeholder for rows with no expand button */
+  .indent-space {
+    display: inline-block;
+    width: 16px;
+  }
+  .filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+  }
+  
+  /* .filters select, .filters .clear-btn {
+    padding: 6px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  } */
+  
+  .clear-btn {
+    background-color: #e74c3c;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+  }
+  
+  .clear-btn:hover {
+    background-color: #c0392b;
+  }
+  .filters h3{
+    margin: 0.3rem 0 0 0;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .p-treetable .p-treetable-tfoor > tr > td{
+    text-align: center;
+    font-size: 14px;
+  }
+  .p-inputtext-sm {
+    width: 11% !important;
+  }
+  .timesheets-report{
+    padding: 1rem;
+  }
+  .p-treetable .p-treetable-tbody > tr > td .p-treetable-indent {
+    width: 80px; /* Adjust indentation width per level */
+  }
+  .filters-timesheets{
+    flex-direction: column;
+  }
+  @media screen and (max-width: 768px) {
+    .p-inputtext-sm {
+    width: 100% !important;
+  }
+  .table-column{
+    font-size: 0.5rem;
+  }
+  }
+  .truncated-text {
+  width: 150px; /* Fixed width for all fields */
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+ 
+.truncated-text:hover::after {
+  content: attr(data-fulltext);
+  position: absolute;
+  background: #333;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  z-index: 1000;
+  white-space: normal;
+  max-width: 300px; /* Adjust tooltip width as needed */
+  word-wrap: break-word;
+  font-size: 0.9rem;
+  margin-left: 10px;
+  }
+.error-message-timesheet{
+  color: #4B5563;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}

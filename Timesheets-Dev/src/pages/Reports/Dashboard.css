@@ -1,0 +1,299 @@
+/* Dashboard-specific styles applying global.css variables and classes */
+
+/* Main dashboard container */
+.dashboard-container {
+  composes: page-container from global; /* Reuse page-container from global.css */
+  background: var(--gradient-bg); /* Brighter gradient */
+   padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%; 
+}
+
+/* Header section */
+.dashboard-header h1 {
+  font-size: var(--font-xl); /* Slightly smaller than --font-2xl for dashboard */
+  font-weight: var(--font-extra-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.dashboard-header p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+}
+
+/* Summary cards grid */
+.summary-cards {
+  display: flex;
+  gap: var(--gap-md);
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.summary-cards .card {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Card header for summary cards */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.card-header span:last-child {
+  color: var(--accent-blue); /* Default color, overridden by card-specific colors */
+}
+
+.card-header.green span:last-child {
+  color: var(--success-green);
+}
+
+.card-header.orange span:last-child {
+  color: var(--warning-orange);
+}
+
+/* Large value in summary cards */
+.card-value {
+  font-size: var(--font-xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+/* Flex container for quick actions and recent activity */
+.dashboard-section {
+  display: flex;
+  gap: var(--gap-md);
+  flex-wrap: wrap;
+}
+
+/* Quick actions section */
+.quick-actions .card {
+  min-width: 300px;
+}
+
+.quick-actions h3 {
+  font-size: var(--font-lg);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.quick-actions p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.quick-actions-grid {
+  display: grid;
+  gap: var(--gap-md);
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.quick-action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--spacing-sm);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--primary-bg);
+  transition: box-shadow var(--transition-normal), transform var(--transition-normal);
+}
+
+.quick-action-item:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.quick-action-item .p-button {
+  width: 100%;
+  text-align: start;
+  font-size: var(--font-sm);
+  border-radius: var(--radius-md);
+}
+
+.quick-action-item p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  text-align: center;
+  margin-top: var(--spacing-sm);
+}
+
+/* Recent activity section */
+.recent-activity .card {
+  min-width: 300px;
+}
+
+.recent-activity h3 {
+  font-size: var(--font-lg);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.recent-activity p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.activity-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  font-size: var(--font-sm);
+  color: var(--text-primary);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.activity-item:hover {
+  background: var(--hover-bg);
+}
+
+.activity-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  color: var(--accent-blue);
+}
+
+.activity-message {
+  font-weight: var(--font-medium);
+}
+
+.activity-time {
+  color: var(--text-secondary);
+  font-size: var(--font-xs);
+  margin-top: var(--spacing-xs);
+  display: block;
+}
+
+.no-activities {
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+}
+
+/* View all activity button */
+.view-all-button {
+  margin-top: var(--spacing-md);
+  text-align: center;
+}
+
+.view-all-button .p-button-text {
+  color: var(--accent-blue);
+  border: 1px solid var(--accent-blue);
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.view-all-button .p-button-text:hover {
+  background: var(--accent-blue);
+  color: var(--primary-bg);
+}
+
+/* Dialog for recent activities */
+.dialog-content .activity-list {
+  margin-bottom: var(--spacing-md);
+}
+
+.recent-activity-dialog .p-dialog {
+  width: 90%;
+  max-width: 600px;
+  border-radius: var(--radius-xl);
+}
+
+.p-dialog .p-dialog-header {
+  background: var(--primary-bg);
+  border-bottom: 1px solid var(--border-color);
+  padding: var(--spacing-lg);
+  font-size: var(--font-lg);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+}
+
+.p-dialog .p-dialog-content {
+  background: var(--primary-bg);
+  padding: var(--spacing-lg);
+  /* border-radius: 0 0 var(--radius-xl) var(--radius-xl); */
+}
+
+.p-paginator {
+  margin-top: var(--spacing-md);
+}
+
+/* Project and user role breakdown */
+.breakdown-card .card {
+  min-width: 300px;
+}
+
+.breakdown-card h3 {
+  font-size: var(--font-lg);
+  font-weight: var(--font-medium);
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.breakdown-card p {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-md);
+}
+
+.breakdown-row {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.breakdown-label {
+  width: 100px;
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+}
+
+.breakdown-count {
+  width: 40px;
+  text-align: right;
+  font-size: var(--font-sm);
+  color: var(--text-primary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .summary-cards .card,
+  .quick-actions .card,
+  .recent-activity .card,
+  .breakdown-card .card {
+    min-width: 100%;
+  }
+
+  .quick-actions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .summary-cards .card,
+  .quick-actions .card,
+  .recent-activity .card,
+  .breakdown-card .card {
+    min-width: 90%;
+  }
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  Infer Timesheets Icon – Black & White  |  Version 1.1  |  23 Jun 2025  -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="80" height="80" viewBox="0 0 80 80"
+     role="img" aria-label="Timesheet icon (black and white)">
+
+  <!-- Sheet (white fill, black border) -->
+  <rect x="10" y="10" width="60" height="60" rx="4" ry="4"
+        fill="#ffffff" stroke="#000000" stroke-width="2"/>
+
+  <!-- Sheet rows -->
+  <g stroke="#000000" stroke-width="3" stroke-linecap="round">
+    <line x1="20" y1="25" x2="60" y2="25"/>
+    <line x1="20" y1="38" x2="60" y2="38"/>
+    <line x1="20" y1="51" x2="60" y2="51"/>
+  </g>
+
+  <!-- Clock face -->
+  <circle cx="55" cy="55" r="18" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <circle cx="55" cy="55" r="15" fill="none" stroke="#000000" stroke-width="3"/>
+
+  <!-- Clock hands -->
+  <line x1="55" y1="55" x2="55" y2="42"
+        stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+  <line x1="55" y1="55" x2="66" y2="55"
+        stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+</svg>

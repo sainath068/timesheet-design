@@ -1,0 +1,217 @@
+/* .client-projects-wrapper {
+    padding: .75rem;
+  }
+   */
+  .client-projects-wrapper .project-header {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .client-projects-wrapper .project-header h2 {
+    margin: 0;
+    height: fit-content;
+  }
+  
+  .client-projects-wrapper .project-header .p-button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    /* background-color: var(--primary-color); */
+    color: #fff;
+  }
+  
+  .project-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .project-search {
+    flex: 1;
+  }
+  
+  .project-sort {
+    width: 150px;
+  }
+  
+  .project-pagination {
+    margin-top: 1rem;
+    margin-left: auto;
+    width: fit-content;
+    justify-content: flex-end;
+  }
+  
+  .p-dialog .p-dialog-header {
+    padding: 1rem 0 0 1rem;
+  }
+  
+  .p-field {
+    margin-top: 1.5em;
+  }
+  
+  .client-projects-wrapper .p-datatable .p-datatable-thead > tr > th {
+    font-size: .8em;
+  }
+  
+  .client-projects-wrapper .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.75rem;
+    font-size: .75em;
+  }
+  
+  .project-pagination .p-paginator-pages .p-paginator-page {
+    height: fit-content;
+  }
+  
+  .p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+    background: none;
+  }
+  
+  .p-paginator .p-paginator-pages .p-paginator-page:not(.p-highlight):hover {
+    background: none;
+  }
+  
+  .p-paginator .p-paginator-first,
+  .p-paginator .p-paginator-prev,
+  .p-paginator .p-paginator-next,
+  .p-paginator .p-paginator-last {
+    height: fit-content;
+  }
+  
+  .client-projects-wrapper .p-tag {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    border-radius: 3px;
+  }
+  
+  .client-projects-wrapper .p-tag-success {
+    background-color: #d4edda;
+    color: #155724;
+  }
+  
+  .client-projects-wrapper .p-tag-warning {
+    background-color: #fff3cd;
+    color: #856404;
+  }
+  
+  .client-projects-wrapper .p-tag-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+  }
+  
+  .client-projects-wrapper .p-tag-primary {
+    background-color: #cce5ff;
+    color: #004085;
+  }
+  
+  .client-projects-wrapper .p-tag-secondary {
+    background-color: #e2e3e5;
+    color: #383d41;
+  }
+  
+  .client-projects-wrapper .p-tag-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+  }
+  
+  .client-projects-wrapper .p-tag-default {
+    background-color: #f8f9fa;
+    color: #495057;
+  }
+  
+  .client-projects-wrapper .p-toolbar {
+    padding: 0.5rem;
+    border-radius: 4px;
+  }
+  
+  .client-projects-wrapper .p-multiselect {
+    min-width: 15rem;
+  }
+  
+  .client-projects-wrapper .p-datatable-filter-row .p-column-filter {
+    width: 100%;
+    font-size: 0.875rem;
+  }
+  
+  .client-projects-wrapper .p-inputtext {
+    font-size: 0.875rem;
+  }
+  
+  /* Table styles */
+  .client-projects-wrapper .p-datatable {
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  
+  .client-projects-wrapper .p-datatable-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    padding: 0.75rem;
+  }
+  
+  /* Button styles */
+  .client-projects-wrapper .p-button {
+    font-size: 0.875rem;
+  }
+  
+  .client-projects-wrapper .p-button-icon-only {
+    width: 2rem;
+  }
+  
+  /* Context menu styles */
+  .client-projects-wrapper .p-contextmenu {
+    font-size: 0.875rem;
+  }
+  
+  /* Status badge styles */
+  .client-projects-wrapper .p-tag-success {
+    background-color: #d4edda;
+    color: #155724;
+  }
+  
+  .client-projects-wrapper .p-tag-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+  }
+  
+  .client-projects-wrapper .p-tag-warning {
+    background-color: #fff3cd;
+    color: #856404;
+  }
+  
+  .client-projects-wrapper .p-tag-primary {
+    background-color: #cce5ff;
+    color: #004085;
+  }
+  
+  .client-projects-wrapper .p-tag-secondary {
+    background-color: #e2e3e5;
+    color: #383d41;
+  }
+  
+  /* Hover effects */
+  .client-projects-wrapper .p-datatable .p-datatable-tbody > tr:hover {
+    background-color: #f8f9fa;
+  }
+  
+  /* Responsive adjustments */
+  @media screen and (max-width: 768px) {
+    .client-projects-wrapper .p-toolbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    
+    .client-projects-wrapper .p-toolbar-group-left,
+    .client-projects-wrapper .p-toolbar-group-right {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .client-projects-wrapper .p-multiselect {
+      min-width: 100%;
+    }
+  }

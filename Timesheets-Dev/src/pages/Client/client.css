@@ -1,0 +1,221 @@
+.client-content{
+  padding: 0.75rem;
+}
+.client-container{
+    padding: 1rem 1rem 0 1rem;
+}
+.client-container .client-header{
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+}
+.client-container .client-header h2{
+    margin: 0;
+    height: fit-content;
+}
+.client-container .client-header .p-button{
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: #fff;
+}
+.client-content{
+    padding: .75rem .75em 0;
+}
+.client-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.client-search {
+  flex: 1;
+}
+
+.client-sort {
+  width: 150px;
+}
+
+.client-filter-btn {
+  white-space: nowrap;
+}
+
+.client-pagination {
+  margin-top: 1rem;
+  margin-left: auto;
+  width: fit-content;
+  justify-content: flex-end;
+}
+.p-dialog .p-dialog-header{
+  padding: 1rem 1rem 0 1rem;
+}
+
+.p-field {
+    margin-top: 1.5em;
+}
+.client-content .p-datatable .p-datatable-thead > tr > th  {
+    font-size: .8em;
+    cursor: move;
+}
+.client-content .p-datatable .p-datatable-tbody > tr > td{
+    padding: 0.75rem;
+    font-size: .75em;
+}
+.client-pagination .p-paginator-pages .p-paginator-page {
+    height: fit-content;
+}
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+    background: none;
+}
+.p-paginator .p-paginator-pages .p-paginator-page:not(.p-highlight):hover{
+    background: none;
+}
+.p-paginator .p-paginator-first, .p-paginator .p-paginator-prev, .p-paginator .p-paginator-next, .p-paginator .p-paginator-last{
+    height: fit-content;
+}
+.p-dropdown{
+    align-items: center;
+    height: fit-content;
+}
+.p-datatable-wrapper{
+    border-radius: 0;
+}
+.p-datatable.p-datatable-sm .p-datatable-header{
+    border-radius: 16px 16px 0 0;
+}
+.p-datatable .p-paginator-bottom{
+    border-radius: 0 0 16px 16px;
+    padding-left: 0;
+    padding-top: 0;
+    justify-content: flex-end;
+}
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight{
+    height: fit-content;
+}
+.p-paginator .p-paginator-pages .p-paginator-page{
+    height: fit-content;
+}
+/* Reduce the height of editable cells */
+.p-datatable .p-editable-column.p-cell-editing {
+    height: auto !important;
+    padding: 0.25rem !important;
+    max-height: 40px !important;
+  }
+  
+  /* Style the input inside editable cells */
+  .p-datatable .p-editable-column.p-cell-editing input.p-inputtext {
+    height: 30px !important; /* Set a fixed height */
+    margin: 0 !important;
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.875rem !important;
+    line-height: 1 !important;
+  }
+  
+  /* Remove extra spacing */
+  .p-datatable .p-editable-column.p-cell-editing .p-column-title,
+  .p-datatable .p-editable-column.p-cell-editing label {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  /* Force proper dimensions for the input container */
+  .p-datatable .p-editable-column.p-cell-editing .p-inputtext,
+  .p-datatable .p-editable-column.p-cell-editing .p-inputwrapper {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    display: block !important;
+  }
+  
+  /* Add !important to override any inline styles or higher specificity rules */
+  td.p-editable-column.p-cell-editing {
+    height: auto !important;
+    max-height: 40px !important;
+    padding: 0.25rem !important;
+  }
+  .p-column-filter-clear-button {
+    display: none !important;
+  }
+  
+
+.p-toolbar{
+  padding: .5rem;
+}
+.p-datatable .p-column-header {
+  cursor: move;
+}
+
+
+/* Hide sort icons by default */
+.p-datatable .p-datatable-thead > tr > th .p-sortable-column-icon {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Show sort icons on column header hover */
+.p-datatable .p-datatable-thead > tr > th:hover .p-sortable-column-icon {
+  opacity: 1;
+}
+
+/* Keep sort icon visible for actively sorted columns */
+.p-datatable .p-datatable-thead > tr > th.p-sortable-column-sorted .p-sortable-column-icon {
+  opacity: 1;
+}
+
+
+
+
+/* If you want to hide the filter row icons as well */
+ .p-datatable .p-filter-column .p-column-filter-menu-button {
+  display: none !important;
+}
+
+
+
+
+
+/* Reduce filter row height */
+.p-datatable .p-datatable-thead > tr:last-child > th {
+  padding: 0.3rem 0.5rem !important;
+  height: 2.5rem !important;
+}
+
+
+/* Reduce pagination section height only */
+.p-datatable .p-paginator-bottom {
+  padding-top: 0.15rem !important;
+  padding-bottom: 0.15rem !important;
+  /* min-height: auto !important;
+  height: auto !important; */
+}
+/* Reduce column filter input height */
+.p-datatable .p-column-filter .p-inputtext {
+  height: 1.8rem !important;
+  padding: 0.3rem 0.5rem !important;
+  font-size: 0.8rem !important;
+}
+
+/* Reduce dropdown filter height */
+.p-datatable .p-column-filter .p-dropdown {
+  height: 1.8rem !important;
+  min-height: 1.8rem !important;
+}
+
+/* .p-datatable .p-column-filter .p-dropdown .p-dropdown-label {
+  padding: 0.3rem 0.5rem !important;
+  font-size: 0.8rem !important;
+} */
+
+/* Reduce calendar filter height */
+.p-datatable .p-column-filter .p-calendar {
+  height: 1.8rem !important;
+}
+
+/* .p-datatable .p-column-filter .p-calendar .p-inputtext {
+  height: 1.8rem !important;
+  padding: 0.3rem 0.5rem !important;
+  font-size: 0.8rem !important;
+} */
+

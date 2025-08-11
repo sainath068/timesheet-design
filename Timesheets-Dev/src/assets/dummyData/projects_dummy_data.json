@@ -1,0 +1,167 @@
+[
+  {
+    "projectID": "PRJ1000",
+    "name": "Data Migration",
+    "clientID": "CLIENT004",
+    "contactID": "CUST001",
+    "startDate": "2024-02-26",
+    "endDate": "2024-04-17",
+    "createdBy": "Manager",
+    "createdOn": "2024-02-25",
+    "status": "Inactive"
+  },
+  {
+    "projectID": "PRJ1001",
+    "name": "AI Integration",
+    "clientID": "CLIENT005",
+    "contactID": "CUST002",
+    "startDate": "2024-01-31",
+    "endDate": "2024-04-07",
+    "createdBy": "Admin",
+    "createdOn": "2024-01-30",
+    "status": "On Hold"
+  },
+  {
+    "projectID": "PRJ1002",
+    "name": "Security Audit",
+    "clientID": "CLIENT008",
+    "contactID": "CUST003",
+    "startDate": "2024-04-21",
+    "endDate": "2024-06-17",
+    "createdBy": "Manager",
+    "createdOn": "2024-04-20",
+    "status": "Pending"
+  },
+  {
+    "projectID": "PRJ1003",
+    "name": "Data Migration",
+    "clientID": "CLIENT001",
+    "contactID": "CUST004",
+    "startDate": "2024-01-09",
+    "endDate": "2024-02-11",
+    "createdBy": "Manager",
+    "createdOn": "2024-01-08",
+    "status": "Inactive"
+  },
+  {
+    "projectID": "PRJ1004",
+    "name": "Cloud Infrastructure",
+    "clientID": "CLIENT003",
+    "contactID": "CUST005",
+    "startDate": "2024-06-05",
+    "endDate": "2024-08-09",
+    "createdBy": "Manager",
+    "createdOn": "2024-06-04",
+    "status": "On Hold"
+  },
+  {
+    "projectID": "PRJ1005",
+    "name": "Security Audit",
+    "clientID": "CLIENT006",
+    "contactID": "CUST007",
+    "startDate": "2024-04-25",
+    "endDate": "2024-07-18",
+    "createdBy": "Admin",
+    "createdOn": "2024-04-24",
+    "status": "Inactive"
+  },
+  {
+    "projectID": "PRJ1006",
+    "name": "Cloud Infrastructure",
+    "clientID": "CLIENT005",
+    "contactID": "CUST012",
+    "startDate": "2024-06-21",
+    "endDate": "2024-09-09",
+    "createdBy": "Manager",
+    "createdOn": "2024-06-20",
+    "status": "Pending"
+  },
+  {
+    "projectID": "PRJ1007",
+    "name": "Cloud Infrastructure",
+    "clientID": "CLIENT002",
+    "contactID": "CUST013",
+    "startDate": "2024-01-15",
+    "endDate": "2024-04-10",
+    "createdBy": "Admin",
+    "createdOn": "2024-01-14",
+    "status": "On Hold"
+  },
+  {
+    "projectID": "PRJ1008",
+    "name": "Cloud Infrastructure",
+    "clientID": "CLIENT007",
+    "contactID": "CUST015",
+    "startDate": "2024-03-02",
+    "endDate": "2024-05-04",
+    "createdBy": "Manager",
+    "createdOn": "2024-03-01",
+    "status": "Inactive"
+  },
+  {
+    "projectID": "PRJ1009",
+    "name": "Cloud Infrastructure",
+    "clientID": "CLIENT003",
+    "contactID": "CUST016",
+    "startDate": "2024-06-05",
+    "endDate": "2024-07-06",
+    "createdBy": "Manager",
+    "createdOn": "2024-06-04",
+    "status": "Active"
+  },
+  {
+    "projectID": "PRJ1010",
+    "name": "Security Audit",
+    "clientID": "CLIENT008",
+    "contactID": "CUST018",
+    "startDate": "2024-06-11",
+    "endDate": "2024-09-07",
+    "createdBy": "Admin",
+    "createdOn": "2024-06-10",
+    "status": "Inactive"
+  },
+  {
+    "projectID": "PRJ1011",
+    "name": "Data Migration",
+    "clientID": "CLIENT006",
+    "contactID": "CUST032",
+    "startDate": "2024-05-11",
+    "endDate": "2024-07-26",
+    "createdBy": "Admin",
+    "createdOn": "2024-05-10",
+    "status": "Active"
+  },
+  {
+    "projectID": "PRJ1012",
+    "name": "Security Audit",
+    "clientID": "CLIENT004",
+    "contactID": "CUST033",
+    "startDate": "2024-01-20",
+    "endDate": "2024-04-18",
+    "createdBy": "Admin",
+    "createdOn": "2024-01-19",
+    "status": "Pending"
+  },
+  {
+    "projectID": "PRJ1013",
+    "name": "CRM Implementation",
+    "clientID": "CLIENT001",
+    "contactID": "CUST040",
+    "startDate": "2024-04-27",
+    "endDate": "2024-07-07",
+    "createdBy": "Admin",
+    "createdOn": "2024-04-26",
+    "status": "Pending"
+  },
+  {
+    "projectID": "PRJ1014",
+    "name": "CRM Implementation",
+    "clientID": "CLIENT007",
+    "contactID": "CUST050",
+    "startDate": "2024-03-16",
+    "endDate": "2024-05-31",
+    "createdBy": "Manager",
+    "createdOn": "2024-03-15",
+    "status": "Active"
+  }
+]

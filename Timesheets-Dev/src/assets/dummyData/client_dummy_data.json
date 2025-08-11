@@ -1,0 +1,132 @@
+[
+  {
+
+    "clientID": "CLIENT001",
+    "name": "Randall, Kelly and Shaw",
+    "email": "jason75@avery-whitaker.com",
+    "website": "https://www.barber.com/",
+    "address": "2963 Perry Plain Suite 804, Juantown, HI 84870",
+    "phone": "(524)912-3421",
+    "createdOn": "Aug 21, 2023",
+    "status": "Pending",
+    "createdBy": "Admin"
+  },
+  {
+
+    "clientID": "CLIENT002",
+    "name": "Lewis-Rodriguez",
+
+    "email": "mirandajane@hotmail.com",
+    "website": "https://fitzpatrick.net/",
+    "address": "173 Larson Plain Suite 574, Lake Jonathan, KY 33299",
+    "phone": "001-529-702-4038x3933",
+    "createdOn": "Jul 19, 2023",
+    "status": "Pending",
+    "createdBy": "Admin"
+  },
+  {
+
+    "clientID": "CLIENT003",
+    "name": "Davis Inc",
+
+    "email": "stevenhammond@cabrera.org",
+    "website": "https://perry.com/",
+    "address": "382 Susan Walk, Fergusonbury, ME 73175",
+    "phone": "219.745.5498x6896",
+    "createdOn": "Nov 07, 2023",
+    "status": "Archived",
+    "createdBy": "System"
+  },
+  {
+
+    "clientID": "CLIENT004",
+    "name": "Johnson PLC",
+
+    "email": "dalebrown@gmail.com",
+    "website": "http://howard-wright.biz/",
+    "address": "6002 Sheila Loop Suite 323, Williamsmouth, MI 75679",
+    "phone": "1912486454",
+    "createdOn": "Jul 25, 2024",
+    "status": "Active",
+    "createdBy": "System"
+  },
+  {
+
+    "clientID": "CLIENT005",
+    "name": "Adams-Smith",
+
+    "email": "ninaallen@hotmail.com",
+    "website": "https://jones.biz/",
+    "address": "5801 White Views, West Jasonshire, AR 36588",
+    "phone": "(908)982-5339x0652",
+    "createdOn": "Jan 29, 2024",
+    "status": "Pending",
+    "createdBy": "System"
+  },
+  {
+
+    "clientID": "CLIENT006",
+    "name": "Scott, Jones and Taylor",
+
+    "email": "ioconnor@thomas.com",
+    "website": "https://davis.com/",
+    "address": "9833 Jamie Court, Lake Rhondaborough, WY 31801",
+    "phone": "165-625-7773",
+    "createdOn": "Nov 26, 2023",
+    "status": "Active",
+    "createdBy": "Admin"
+  },
+  {
+
+    "clientID": "CLIENT007",
+    "name": "Garza PLC",
+
+    "email": "thomas11@hotmail.com",
+    "website": "https://www.walker.com/",
+    "address": "4798 Kerri Camp, Brandonburgh, CA 06708",
+    "phone": "+1-413-563-6049x6004",
+    "createdOn": "Nov 25, 2023",
+    "status": "Inactive",
+    "createdBy": "Admin"
+  },
+  {
+
+    "clientID": "CLIENT008",
+    "name": "Henson-Evans",
+
+    "email": "carolyn63@brandt.net",
+    "website": "https://www.melendez.info/",
+    "address": "384 Ryan Unions Suite 293, Smithmouth, WV 63557",
+    "phone": "+1-374-329-4016",
+    "createdOn": "Feb 17, 2024",
+    "status": "Archived",
+    "createdBy": "User"
+  },
+  {
+
+    "clientID": "CLIENT009",
+    "name": "Lopez Group",
+
+    "email": "stephen50@yahoo.com",
+    "website": "https://ballard-benson.com/",
+    "address": "85889 Ramirez Unions Apt. 391, North Kentburgh, UT 56252",
+    "phone": "104-926-7167x72562",
+    "createdOn": "Sep 16, 2024",
+    "status": "Pending",
+    "createdBy": "Manager"
+  },
+  {
+
+    "clientID": "CLIENT010",
+    "name": "West, Mcintyre and Cook",
+
+    "email": "mcowan@walker-weaver.com",
+    "website": "https://walker-harper.biz/",
+    "address": "45902 Cody Mills, South James, SC 14485",
+    "phone": "+1-633-471-9000x2231",
+    "createdOn": "Jul 04, 2024",
+    "status": "Pending",
+    "createdBy": "User"
+
+  }
+]

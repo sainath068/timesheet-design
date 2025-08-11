@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope&display=swap');
+
+:root {
+  --app-font: 'Manrope', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--app-font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.p-component {
+  font-family: var(--app-font) !important;
+}
+.p-placeholder {
+  font-family: var(--app-font) !important;
+}
+
+/* Custom Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  /* border-radius: 4px; */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ffffff;
+  /* border-radius: 4px; */
+  border: 1px solid #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ffffff;
+}
+.p-tag.p-tag-success {
+    background-color: #4CAF50;
+  }
+  .p-button.p-button-success{
+    background-color: #4CAF50;
+  }
+
+  .p-dropdown-panel .p-dropdown-items {
+   font-size: 15px;
+}
+

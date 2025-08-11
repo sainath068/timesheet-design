@@ -1,0 +1,345 @@
+
+.user-container{
+  padding: 1rem 1rem 0 1rem;
+}
+.user-container .client-header{
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+.user-container .client-header h2{
+  margin: 0;
+  height: fit-content;
+}
+.user-container .client-header .p-button{
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: #fff;
+}
+.user-content{
+  padding: .75rem;
+}
+.user-controls {
+display: flex;
+align-items: center;
+gap: 1rem;
+margin-bottom: 1rem;
+}
+
+.user-search {
+flex: 1;
+}
+
+.user-sort {
+width: 150px;
+}
+
+.user-filter-btn {
+white-space: nowrap;
+}
+
+.user-pagination {
+margin-top: 1rem;
+margin-left: auto;
+width: fit-content;
+justify-content: flex-end;
+}
+.p-dialog .p-dialog-header{
+  padding: 1rem 1rem 0 1rem;
+
+}
+
+.p-field {
+  margin-top: 1.5em;
+}
+.user-content .p-datatable .p-datatable-thead > tr > th  {
+  font-size: .8em;
+  cursor: move;
+}
+/* .p-datatable .p-datatable-thead > tr > th {
+  border: none;
+   padding: .75rem; 
+} */
+.user-content .p-datatable .p-datatable-tbody > tr > td{
+  padding: 0.75rem;
+  font-size: .75em;
+}
+.user-pagination .p-paginator-pages .p-paginator-page {
+  height: fit-content;
+}
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+  background: none;
+}
+.p-paginator .p-paginator-pages .p-paginator-page:not(.p-highlight):hover{
+  background: none;
+}
+.p-paginator .p-paginator-first, .p-paginator .p-paginator-prev, .p-paginator .p-paginator-next, .p-paginator .p-paginator-last{
+  height: fit-content;
+}
+.p-datatable.p-paginator-bottom .p-paginator .p-component{
+  margin: 0px;
+}
+.p-dropdown{
+  align-items: center;
+  height: fit-content;
+}
+.p-datatable-wrapper{
+  border-radius: 0;
+}
+.p-datatable.p-datatable-sm .p-datatable-header{
+  border-radius: 16px 16px 0 0;
+}
+.p-datatable .p-paginator-bottom{
+  border-radius: 0 0 16px 16px;
+  padding-left: 0;
+  padding-top: 0;
+  justify-content: flex-end;
+}
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight{
+  height: fit-content;
+}
+.p-paginator .p-paginator-pages .p-paginator-page{
+  height: fit-content;
+}
+/* Reduce the height of editable cells */
+.p-datatable .p-editable-column.p-cell-editing {
+  height: auto !important;
+  padding: 0.25rem !important;
+  max-height: 40px !important;
+}
+
+/* Style the input inside editable cells */
+.p-datatable .p-editable-column.p-cell-editing input.p-inputtext {
+  height: 30px !important; /* Set a fixed height */
+  margin: 0 !important;
+  padding: 0.25rem 0.5rem !important;
+  font-size: 0.875rem !important;
+  line-height: 1 !important;
+}
+
+/* Remove extra spacing */
+.p-datatable .p-editable-column.p-cell-editing .p-column-title,
+.p-datatable .p-editable-column.p-cell-editing label {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Force proper dimensions for the input container */
+.p-datatable .p-editable-column.p-cell-editing .p-inputtext,
+.p-datatable .p-editable-column.p-cell-editing .p-inputwrapper {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  display: block !important;
+}
+
+/* Add !important to override any inline styles or higher specificity rules */
+td.p-editable-column.p-cell-editing {
+  height: auto !important;
+  max-height: 40px !important;
+  padding: 0.25rem !important;
+}
+.p-column-filter-clear-button {
+  display: none !important;
+}
+.p-checkbox{
+  width: 14px;
+  height: 14px;
+}
+
+.p-checkbox .p-checkbox-box,.p-checkbox-input,.p-checkbox .p-component {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+
+}
+.p-toolbar{
+padding: .5rem;
+}
+.p-datatable .p-column-header {
+cursor: move;
+}
+.user-content {
+  padding: 1rem;
+}
+.mb-2 {
+  margin-bottom: 0.5rem !important;
+}
+.flex.align-items-center.gap-2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+.status-badge {
+  
+  border-radius: 6px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  border-radius: 6px;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.status-active {
+  background-color: #4CAF50; /* Strong green */
+  color: #ffffff;
+}
+
+.status-inactive {
+  background-color: #3B82F6; /* Strong red */
+  color: #ffffff;
+}
+
+.status-pending {
+  background-color: #F97316; /* Strong yellow */
+  /* color: #212529; /* Dark text for contrast */
+  color: #ffffff;
+} 
+
+.status-archived {
+  background-color: #EF4444; /* Strong blue */
+  color: #ffffff;
+}
+/* Hide sort icons by default */
+.p-datatable .p-datatable-thead > tr > th .p-sortable-column-icon {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Show sort icons on column header hover */
+.p-datatable .p-datatable-thead > tr > th:hover .p-sortable-column-icon {
+  opacity: 1;
+}
+
+/* Keep sort icon visible for actively sorted columns */
+.p-datatable .p-datatable-thead > tr > th.p-sortable-column-sorted .p-sortable-column-icon {
+  opacity: 1;
+}
+
+
+
+
+/* If you want to hide the filter row icons as well */
+ .p-datatable .p-filter-column .p-column-filter-menu-button {
+  display: none !important;
+}
+
+
+
+/* Table container border - only outside border */
+
+
+/* Table wrapper border - only outside border */
+.p-datatable-wrapper {
+  border: 1px  rgb(128,128,128);
+  /* border-top:0; */
+  border-radius: 8px;
+  background-color: #FFFFFF;
+}
+
+
+
+
+/* Status Tag Styles with Hover Effects */
+.p-tag{
+  padding: 0.25rem 0.4rem;
+  border-radius: 3px;
+}
+/* Success/Active Status */
+.p-tag.p-tag-success {
+  background-color: #DCFFF1 !important; /* Active Status*/
+  color: #212529 !important;
+  font-weight: 500;
+}
+.p-datatable .p-datatable-tbody > tr:hover .p-tag.p-tag-success {
+  background-color: #a4ffda !important; 
+}
+
+
+.p-tag.p-tag-secondary {
+  background-color: #7abbf0 !important; /* Inactive Status*/
+  color: #212529 !important;
+ font-weight: 500;
+}
+.p-datatable .p-datatable-tbody > tr:hover .p-tag.p-tag-secondary {
+  background-color: #2196f3 !important; /* Inactive Status on row hover */
+}
+
+.p-tag.p-tag-danger {
+  background-color: #fee2e2 !important; /* On Hold Status*/
+  color: #212529 !important;
+  font-weight: 500;
+}
+.p-datatable .p-datatable-tbody > tr:hover .p-tag.p-tag-danger {
+  background-color: #d87373 !important; /* On Hold Status on row hover */
+}
+
+
+
+.p-tag.p-tag-warning {
+  background-color: #fef9c3 !important; /*Pending Status */
+  color: #212529 !important;
+  font-weight: 500;
+}
+.p-datatable .p-datatable-tbody > tr:hover .p-tag.p-tag-warning {
+  background-color: #f9ee71 !important; /* Pending Status on row hover */
+}
+
+.p-tag.p-tag-info{
+  background-color: #a8cafa !important;/*In Progress Status */
+  color: #212529 !important;
+  font-weight: 500;
+}
+.p-datatable .p-datatable-tbody > tr:hover .p-tag.p-tag-info {
+  background-color: #5f9ff9 !important; /* In Progress Status on row hover */
+}
+
+.p-tag.p-tag-primary {
+  background-color: #d2f8d2 !important; /* Soft green */
+  color: #212529 !important;
+  font-weight: 500;
+}
+.p-datatable .p-datatable-tbody > tr:hover .p-tag.p-tag-primary {
+  background-color: #98e698 !important; /* Primary Status on row hover */
+}
+
+
+.p-tag.p-tag-help {
+  background-color: #e0d9f9 !important; /* Soft lavender */
+  color: #212529 !important;
+  font-weight: 500;
+}
+ .p-datatable .p-datatable-tbody > tr:hover .p-tag.p-tag-help {
+  background-color: #c3b4f1 !important; /* Help Status on row hover */
+}
+
+
+
+
+/* Remove individual p-tag hover effects */
+.p-tag.p-tag-success:hover,
+.p-tag.p-tag-secondary:hover,
+.p-tag.p-tag-danger:hover,
+.p-tag.p-tag-warning:hover,
+.p-tag.p-tag-info:hover,
+.p-tag.p-tag-primary:hover,
+.p-tag.p-tag-help:hover {
+  background-color: inherit !important;
+}
+
+/* Add row hover effects for status tags */
+
+
+
+
+
+
+
+
+
+
+

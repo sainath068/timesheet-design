@@ -1,0 +1,367 @@
+.invalid-input {
+  width : 100%;
+  border: 1px solid red !important;
+}
+
+.error-textsp{
+  list-style-type: none;
+  text-align: left;
+  font-size: 1rem;
+  color: #dc2626;
+}
+#password.p-inputtext.p-component {
+  width: 100%;
+}
+#confirmPassword.p-inputtext.p-component {
+    width: 100%;
+}
+.p-inputtext{
+  width : 100%;
+}
+.enabled-button {
+  background-color: var(--primary-color) !important;
+  border: none;
+  cursor: pointer;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: (var(--gradient-bg));
+  min-height: 100vh;
+  /* padding: 2rem; */
+}
+
+.inner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-wrapper {
+  margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.logo-img {
+  height: 75px;
+  width: 75px;
+  border-radius: 50%;
+  background-color: #fff;
+  padding : 1px;
+}
+.signin-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.signin-logo {
+  width: 200px;
+  height: 100px;
+  object-fit: contain;
+  /* border-radius: 50%; */
+  /* background-color: #fff; */
+  padding: 6px;
+  /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); */
+}
+
+
+/* .card-box {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+ 
+  width: 100%;
+  padding: 2rem 1.5rem;
+} */
+.card-box {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 100%;
+  min-width: 460px; /* Prevent it from stretching too wide on large screens */
+  padding: 2rem 1.5rem;
+  box-sizing: border-box;
+}
+
+.login-card {
+  width: 100%;
+}
+
+.signin-header {
+  text-align: center;
+}
+
+.signin-title {
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+}
+
+.label-text {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.email-input-field {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+.disable-color {
+  background-color: #e0e0e0;
+  width: 100%;
+  color: black;
+  border: none;
+  cursor: not-allowed;
+}
+.required-asterisk {
+  color: red;
+  font-weight: bold;
+}
+
+.invalid-input {
+  border: 1px solid red !important;
+  box-shadow: 0 0 0 0.1rem rgba(255, 0, 0, 0.25);
+}
+
+.password-input-field {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+.toggle-password-icon {
+  position: absolute;
+  top: 38px;
+  right: 12px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #888;
+}
+/* 
+.button-group {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+} */
+
+/* .custom-button {
+  width: 100%;
+  border-radius: 50px;
+  background-color: #ccc;
+  color: #fafafa;
+  border: none;
+  font-size: 1rem;
+  padding: 0.7rem;
+  cursor: not-allowed;
+} */
+.custom-button {
+  width: 100%;
+  color: var(--primary-bg);
+  border: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+  cursor: not-allowed;
+  position: relative; /* Position relative to allow absolute positioning of the spinner */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 40px; /* Set a fixed minimum height for the button */
+}
+
+.enabled-button {
+  background-color: #00c49a;
+  cursor: pointer;
+}
+.button-center {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem; /* optional spacing */
+}
+.token-error {
+  text-align: center;
+}
+.token-error1{
+  font-size: 15px;
+}
+.terms-text {
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.forgot-password-link {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.text-link {
+  color: #0a66c2;
+  text-decoration: underline;
+  font-size: 0.85rem;
+}
+
+.custom-divider {
+  margin: 1.5rem 0;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.google-button {
+  width: 100%;
+  color: #000;
+  border: 2px solid #ccc;
+  padding: 14px 20px;
+  border-radius: 50px;
+  background-color: white;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.google-icon {
+  width: 18px;
+  height: 18px;
+}
+.error-text {
+  color: red;
+  font-size: 11px;
+  margin-top: 4px;
+  display: block;
+}
+.sign-error-text{
+  color: red;
+  font-size: 15px;
+  margin-top: 4px;
+  text-align: center;
+}
+/* Mobile: up to 480px */
+@media (max-width: 480px) {
+  .inner-container {
+    width: 90%;
+  }
+  .error-text,.error-text1 {
+    font-size: 9px;
+  }
+  .card-box {
+    /* width: 75%; */
+    min-width: 50px;
+    padding: 1.5rem 1rem;
+  }
+
+  .signin-title {
+    font-size: 1rem;
+  }
+
+  .custom-button,
+  .google-button {
+    font-size: 0.9rem;
+  }
+
+  .label-text {
+    font-size: 0.85rem;
+  }
+  .email-input-field::placeholder,
+  .disable-color::placeholder,
+  .password-input-field::placeholder {
+    font-size: 10px;
+  }
+  .toggle-password-icon {
+    font-size: 10px;
+  }
+}
+@media (max-width: 228px) {
+  .toggle-password-icon {
+    font-size: 6px;
+  }
+  .email-input-field::placeholder,
+  .password-input-field::placeholder {
+    font-size: 6px;
+  }
+}
+@media (max-width: 203px) {
+  .toggle-password-icon {
+    font-size: 0px;
+  }
+  .error-text,.error-text1 {
+    font-size: 8px;
+  }
+}
+
+/* Tablets: 481px to 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+  .card-box {
+    /* min-width: none; */
+    width: 90%;
+    padding: 2rem;
+  }
+
+  .signin-title {
+    font-size: 1.6rem;
+  }
+
+  .custom-button,
+  .google-button {
+    font-size: 1rem;
+    padding: 0.75rem;
+  }
+
+  .label-text,
+  .error-text,.error-text1 {
+    font-size: 10px;
+  }
+
+  .email-input-field,
+  .password-input-field {
+    font-size: 1rem;
+  }
+}
+
+/* Small laptops: 769px to 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .main-container {
+    padding: 3rem;
+  }
+
+  .card-box {
+    /* min-width:none; */
+    width: 85%;
+    padding: 2.5rem;
+  }
+
+  .signin-title {
+    font-size: 1.8rem;
+  }
+
+  .custom-button,
+  .google-button {
+    padding: 0.9rem;
+    font-size: 1.05rem;
+  }
+
+  .input-group {
+    margin-bottom: 1.4rem;
+  }
+}
+
+/* Desktops: above 1024px */
+/* @media (min-width: 1025px) {
+  .card-box {
+    width: 80%;
+    max-width: 460px;
+  }
+} */

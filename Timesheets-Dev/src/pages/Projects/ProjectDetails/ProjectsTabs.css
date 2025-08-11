@@ -1,0 +1,254 @@
+.project-tabs-container {
+  padding: 0.75rem;
+  /* max-width: 800px; */
+  margin: 0 auto;
+}
+
+.tab-content {
+  margin-top: 5px;
+  height: calc(100vh - 190px); 
+  overflow-y: auto;
+  font-size: .8em;
+}
+
+.task-name {
+  font-size: 1rem;
+}
+
+.card-container {
+  padding: 10px;
+  /* margin-top: 10px; */
+  font-size: .8em;
+}
+
+.p-tabmenu .p-tabmenu-nav {
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-width: 0 0 2px 0;
+}
+
+.overview-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  /* margin-top: 1rem; */
+  border-radius: 6px;
+}
+
+.overview-section {
+  flex: 1 1 300px; /* try to take 300px but shrink if needed */
+  min-width: 0; /* <-- important fix */
+  width: 100%; /* full width inside flex item */
+  border-radius: 6px;
+}
+
+.totals-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Divider and Details styles (no change needed) */
+.divider {
+  height: 1px;
+  background-color: #ddd;
+  margin: 1rem 0;
+}
+
+.section-heading {
+  font-weight: bold;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.details-item {
+  font-size: .75em;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #555;
+}
+
+/* Align search and assign button */
+.search-assign-container {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.search-assign-container .p-inputtext {
+  flex-grow: 1; /* Search box takes available space */
+  max-width: 400px; /* Optional: You can control max width of the search bar */
+}
+
+.search-assign-container .p-button {
+  margin-left: 20px; /* Space between the search and the button */
+}
+
+/* Style for actions column */
+.p-button-rounded {
+  border-radius: 50px;
+}
+
+/* Dialog styling (Optional - if you'd like to adjust the dialog width or padding) */
+.p-dialog {
+  border-radius: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  /* On smaller screens, stack the search bar and button */
+  .search-assign-container {
+    flex-direction: column; /* Stack vertically */
+    align-items: flex-start; /* Align to the left */
+  }
+
+  .search-assign-container .p-inputtext {
+    width: 100%; /* Make search bar take full width */
+    margin-bottom: 10px; /* Add spacing between the search bar and the button */
+  }
+
+  .search-assign-container .p-button {
+    width: auto; /* Don't make the button full-width */
+    max-width: 200px; /* Set a maximum width for the button */
+    margin-left: 0; /* Remove margin-left for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  /* Further adjustments for very small screens */
+  .search-assign-container .p-inputtext {
+    max-width: 100%; /* Allow search bar to take full width */
+  }
+
+  .search-assign-container .p-button {
+    max-width: 100%; /* Make button full-width on very small screens */
+  }
+}
+
+/* Responsive - safe for very small screens */
+@media (max-width: 768px) {
+  .overview-grid {
+    flex-direction: column;
+  }
+}
+
+/* General responsive toolbar */
+.p-toolbar {
+  flex-wrap: wrap; /* Allow toolbar items to wrap on small screens */
+  gap: 0.5rem;
+  justify-content: space-between;
+}
+
+/* Ensure toolbar items don't overflow */
+.p-toolbar .p-button,
+.p-toolbar .p-inputtext {
+  max-width: 100%;
+  flex: 1 1 auto;
+}
+
+/* Responsive tooltip text */
+.p-tooltip {
+  max-width: 90vw; /* Tooltip shouldn't exceed screen width */
+  word-wrap: break-word;
+  white-space: normal; /* Ensure wrapping */
+  font-size: 0.9em;
+  z-index: 9999; /* Ensure it's above other UI */
+}
+
+/* Optional: reduce font-size on smaller screens */
+@media (max-width: 480px) {
+  .p-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .p-tooltip {
+    font-size: 0.75em;
+  }
+}
+
+.task-item {
+  /* width: 300px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  position: relative;
+  /* overflow: hidden;  */
+}
+@media (max-width: 360px){
+  .task-item{
+    flex-direction: column;
+  }
+}
+.task-assigned-placeholder {
+  min-height: 1.5rem;
+}
+
+.task-bin-button {
+  width: 2rem;
+  height: 1.5rem;
+  padding-top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.5rem;
+}
+
+.p-button.p-button-icon-only {
+  width: 2rem;
+  padding: 0.5rem 0;
+}
+
+.completed-task-delete-btn {
+  background: transparent;
+  border: none;
+  color: #dc3545; /* Bootstrap red for danger */
+  padding: 0.4rem;
+  font-size: 1rem;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+/* Button with icon only */
+.DeleteTask {
+  width: 2rem;
+  padding-top: 0px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .task-item {
+    width: 100%; /* Make task container full-width on smaller screens */
+    padding: 0.5rem;
+  }
+
+  .task-bin-button {
+    right: 5px; /* Adjust positioning for smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .task-item {
+    width: 100%; /* Full-width for very small screens */
+  }
+
+  .task-bin-button {
+    right: 5px; /* Adjust for smaller screens */
+  }
+}

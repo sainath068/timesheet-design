@@ -1,0 +1,122 @@
+[
+    {
+      "taskId": "TASK001",
+      "name": "Setup Project Infrastructure",
+      "description": "Initialize the project structure and dependencies",
+      "assignedTo": "USR001",
+      "assignedAt": "2024-04-10",
+      "createdAt": "2024-04-05",
+      "createdBy": "Admin",
+      "updatedAt": "2024-04-10",
+      "updatedBy": "Admin",
+      "status": "Completed"
+    },
+    {
+      "taskId": "TASK002",
+      "name": "Create Database Schema",
+      "description": "Design and implement database structure",
+      "assignedTo": "USR002",
+      "assignedAt": "2024-04-12",
+      "createdAt": "2024-04-08",
+      "createdBy": "Admin",
+      "updatedAt": "2024-04-15",
+      "updatedBy": "Manager",
+      "status": "In Progress"
+    },
+    {
+      "taskId": "TASK003",
+      "name": "Implement User Authentication",
+      "description": "Create login/registration functionality",
+      "assignedTo": "USR003",
+      "assignedAt": "2024-04-15",
+      "createdAt": "2024-04-10",
+      "createdBy": "Manager",
+      "updatedAt": "2024-04-16",
+      "updatedBy": "Admin",
+      "status": "Pending"
+    },
+    {
+      "taskId": "TASK004",
+      "name": "Design Frontend UI",
+      "description": "Create mockups and implement UI components",
+      "assignedTo": "USR004",
+      "assignedAt": "2024-04-18",
+      "createdAt": "2024-04-12",
+      "createdBy": "Admin",
+      "updatedAt": "2024-04-20",
+      "updatedBy": "Admin",
+      "status": "In Progress"
+    },
+    {
+      "taskId": "TASK005",
+      "name": "QA Testing",
+      "description": "Test application functionality and report bugs",
+      "assignedTo": "USR005",
+      "assignedAt": "2024-04-25",
+      "createdAt": "2024-04-15",
+      "createdBy": "Manager",
+      "updatedAt": "2024-04-27",
+      "updatedBy": "Admin",
+      "status": "Not Started"
+    },
+    {
+      "taskId": "TASK006",
+      "name": "API Integration",
+      "description": "Connect frontend with backend APIs",
+      "assignedTo": "USR006",
+      "assignedAt": "2024-04-20",
+      "createdAt": "2024-04-18",
+      "createdBy": "Admin",
+      "updatedAt": "2024-04-22",
+      "updatedBy": "Manager",
+      "status": "In Progress"
+    },
+    {
+      "taskId": "TASK007",
+      "name": "Deployment Setup",
+      "description": "Configure deployment pipeline and environments",
+      "assignedTo": "USR001",
+      "assignedAt": "2024-04-28",
+      "createdAt": "2024-04-20",
+      "createdBy": "Manager",
+      "updatedAt": "2024-04-30",
+      "updatedBy": "Admin",
+      "status": "Not Started"
+    },
+    {
+      "taskId": "TASK008",
+      "name": "Documentation",
+      "description": "Create user and developer documentation",
+      "assignedTo": "USR002",
+      "assignedAt": "2024-05-01",
+      "createdAt": "2024-04-25",
+      "createdBy": "Admin",
+      "updatedAt": "2024-05-03",
+      "updatedBy": "Admin",
+      "status": "Not Started"
+    },
+    {
+      "taskId": "TASK009",
+      "name": "Performance Optimization",
+      "description": "Improve application performance and loading times",
+      "assignedTo": "USR003",
+      "assignedAt": "2024-05-05",
+      "createdAt": "2024-04-30",
+      "createdBy": "Manager",
+      "updatedAt": "2024-05-07",
+      "updatedBy": "Admin",
+      "status": "Not Started"
+    },
+    {
+      "taskId": "TASK010",
+      "name": "Security Audit",
+      "description": "Perform security testing and fix vulnerabilities",
+      "assignedTo": "USR004",
+      "assignedAt": "2024-05-10",
+      "createdAt": "2024-05-01",
+      "createdBy": "Admin",
+      "updatedAt": "2024-05-12",
+      "updatedBy": "Manager",
+      "status": "Not Started"
+    }
+  ]

@@ -1,0 +1,13 @@
+.p-dialog .p-dialog-content{
+    padding: 1.5rem 2rem;
+    overflow-y: auto !important;
+}
+.dialog-header{
+    display: flex;
+}
+.p-dialog .p-dialog-content{
+    padding: 1.5rem 2rem !important;
+}
+.p-dialog-mask.p-component-overlay{
+    backdrop-filter: blur(3px) ;
+}

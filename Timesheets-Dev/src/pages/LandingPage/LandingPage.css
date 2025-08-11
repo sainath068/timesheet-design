@@ -1,0 +1,24 @@
+/* .Main_LandingPage1{
+    padding: 24px; 
+    text-align:center; 
+}
+.summary-cards{
+    display: flex; 
+    gap: 1rem;
+    justify-content: space-between;
+}
+@media screen and (max-width: 768px) {
+  .dashboard-subtitle,
+  .card-header,
+  .card-description,
+  .button-group .p-button,
+  .recent-activity li,
+  .view-all-button {
+    font-size: 0.875rem;
+  }
+  .summary-cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    
+    }
+} */

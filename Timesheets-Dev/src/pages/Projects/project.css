@@ -1,0 +1,148 @@
+.project-container {
+  padding: 1rem 1rem 0 1rem;
+}
+
+.project-container .project-header {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.project-container .project-header h2 {
+  margin: 0;
+  height: fit-content;
+}
+
+.project-container .project-header .p-button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.project-content {
+  padding: 1rem;
+}
+
+.project-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.project-search {
+  flex: 1;
+}
+
+.project-sort {
+  width: 150px;
+}
+
+.project-pagination {
+  margin-top: 1rem;
+  margin-left: auto;
+  width: fit-content;
+  justify-content: flex-end;
+}
+
+.p-dialog .p-dialog-header {
+  padding: 1rem 1rem 0 1rem;
+}
+
+.p-field {
+  margin-top: 1.5em;
+}
+
+/* Ensure table respects column widths */
+.p-datatable.p-datatable-resizable-columns {
+  width: 100% !important;
+  table-layout: fixed; /* Enforce fixed layout to respect column widths */
+}
+
+/* Table headers */
+.p-datatable.p-datatable-resizable-columns .p-datatable-thead > tr > th {
+  font-size: 0.8em;
+  width: inherit !important; /* Respect the width set in Column style */
+  min-width: inherit !important; /* Respect the width set in Column style */
+  padding: 0.75rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+
+/* Table cells */
+.p-datatable.p-datatable-resizable-columns .p-datatable-tbody > tr > td {
+  font-size: 0.75em;
+  width: inherit !important; /* Respect the width set in Column style */
+  min-width: inherit !important; /* Respect the width set in Column style */
+  padding: 0.75rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+
+/* Ensure resizable columns respect specified widths */
+.p-datatable.p-datatable-resizable-columns .p-resizable-column {
+  width: inherit !important; /* Respect the width set in Column style */
+  min-width: inherit !important; /* Respect the width set in Column style */
+}
+
+/* Paginator styles */
+.project-pagination .p-paginator-pages .p-paginator-page {
+  height: fit-content;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page {
+  height: 2rem;
+  width: 2rem;
+  margin: 0 0.1rem;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+  background: none;
+}
+
+.p-paginator .p-paginator-pages .p-paginator-page:not(.p-highlight):hover {
+  background: none;
+}
+
+.p-paginator .p-paginator-first,
+.p-paginator .p-paginator-prev,
+.p-paginator .p-paginator-next,
+.p-paginator .p-paginator-last {
+  height: fit-content;
+}
+
+.p-multiselect-label {
+  padding: 0.35rem;
+}
+
+
+/* Hide sort icons by default */
+.p-datatable .p-datatable-thead > tr > th .p-sortable-column-icon {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Show sort icons on column header hover */
+.p-datatable .p-datatable-thead > tr > th:hover .p-sortable-column-icon {
+  opacity: 1;
+}
+
+/* Keep sort icon visible for actively sorted columns */
+.p-datatable .p-datatable-thead > tr > th.p-sortable-column-sorted .p-sortable-column-icon {
+  opacity: 1;
+}
+
+
+
+
+/* If you want to hide the filter row icons as well */
+ .p-datatable .p-filter-column .p-column-filter-menu-button {
+  display: none !important;
+}

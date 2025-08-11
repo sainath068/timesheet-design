@@ -1,0 +1,149 @@
+.contact-content {
+    padding: .75rem;
+
+  }
+  
+  .contact-content .contact-header {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .contact-content .contact-header h2 {
+    margin: 0;
+    height: fit-content;
+  }
+  
+  .contact-content .contact-header .p-button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: #fff;
+  }
+  
+
+  
+  .contact-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .contact-search {
+    flex: 1;
+  }
+  
+  .contact-sort {
+    width: 150px;
+  }
+  
+  .contact-pagination {
+    margin-top: 1rem;
+    margin-left: auto;
+    width: fit-content;
+    justify-content: flex-end;
+  }
+  
+  .p-dialog .p-dialog-header {
+    padding: 1rem 1rem 0 1rem;
+  }
+  
+  .p-field {
+    margin-top: 1.5em;
+  }
+  
+  .contact-content .p-datatable .p-datatable-thead > tr > th {
+    font-size: .8em;
+  }
+  
+  .contact-content .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.75rem;
+    font-size: .75em;
+  }
+  
+  .contact-pagination .p-paginator-pages .p-paginator-page {
+    height: fit-content;
+  }
+  
+  .p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+    background: none;
+  }
+  
+  .p-paginator .p-paginator-pages .p-paginator-page:not(.p-highlight):hover {
+    background: none;
+  }
+  
+  .p-paginator .p-paginator-first,
+  .p-paginator .p-paginator-prev,
+  .p-paginator .p-paginator-next,
+  .p-paginator .p-paginator-last {
+    height: fit-content;
+  }
+  
+  .contact-content .p-tag {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    border-radius: 6px;
+    color: #ffffff;
+    /* font-weight: 700; */
+  }  
+  .contact-content .p-toolbar {
+    padding: 0.5rem;
+    border-radius: 4px;
+  }
+  
+  .contact-content .p-multiselect {
+    min-width: 15rem;
+  }
+  
+  .contact-content .p-datatable-filter-row .p-column-filter {
+    width: 100%;
+    font-size: 0.875rem;
+  }
+  .p-column-filter::placeholder {
+  padding: 2px; /* Adjust padding as needed */
+  font-size: 14px; /* Adjust font size as needed */
+}
+  /* .contact-content .p-inputtext {
+    font-size: 0.875rem;
+  } */
+   .contact-content .p-datatable {
+  width: 100%;
+  table-layout: fixed; /* Ensures columns respect specified widths */
+}
+
+/* Hide sort icons by default */
+.p-datatable .p-datatable-thead > tr > th .p-sortable-column-icon {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Show sort icons on column header hover */
+.p-datatable .p-datatable-thead > tr > th:hover .p-sortable-column-icon {
+  opacity: 1;
+}
+
+/* Keep sort icon visible for actively sorted columns */
+.p-datatable .p-datatable-thead > tr > th.p-sortable-column-sorted .p-sortable-column-icon {
+  opacity: 1;
+}
+
+
+
+
+/* If you want to hide the filter row icons as well */
+ .p-datatable .p-filter-column .p-column-filter-menu-button {
+  display: none !important;
+}
+
+
+
+
+
+
+
+
+

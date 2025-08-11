@@ -1,0 +1,695 @@
+.track-container {
+  background: var(--gradient-bg);
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.toolbar {
+  background: var(--primary-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  flex-wrap: wrap;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-md);
+}
+
+.toolbar-button {
+  padding: var(--spacing-sm);
+  font-size: var(--font-sm);
+  background: var(--primary-color);
+  color: var(--primary-bg);
+  border-radius: var(--radius-md);
+  transition: var(--transition-normal);
+}
+
+.toolbar-button:hover {
+  background: var(--primary-hover);
+}
+
+.user-dropdown {
+  min-width: 220px;
+  font-size: var(--font-sm);
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+}
+
+.dropdown-icon {
+  margin-right: var(--spacing-sm);
+}
+
+.submit-button {
+  padding: var(--spacing-sm);
+  font-size: var(--font-sm);
+  background: var(--success-green);
+  color: var(--primary-bg);
+  border-radius: var(--radius-md);
+  transition: var(--transition-normal);
+}
+
+.submit-button:hover {
+  background: var(--success-green);
+  opacity: 0.9;
+}
+
+.mode-select {
+  outline: none;
+}
+
+.timesheets-container {
+  background: var(--primary-bg);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.card {
+  background: var(--primary-bg);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.day-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.date-small {
+  font-size: 10px;
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+/* Table styling to match the reference image */
+.timesheet-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.timesheet-table .p-datatable-thead > tr > th {
+  background-color: #f8f9fa !important;
+  border: 1px solid #dee2e6 !important;
+  padding: 12px 8px !important;
+  text-align: center !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  color: #6c757d !important;
+}
+
+.timesheet-table .p-datatable-tbody > tr > td {
+  border: 1px solid #dee2e6 !important;
+  padding: 8px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  background-color: white !important;
+}
+
+.timesheet-table .p-datatable-tbody > tr:hover > td {
+  background-color: #f8f9fa !important;
+}
+
+.timesheet-table .p-datatable-tfoot > tr > td {
+  background-color: #f8f9fa !important;
+  /* border: 1px solid #dee2e6 !important; */
+  padding: 12px 8px !important;
+  text-align: center !important;
+  font-weight: bold !important;
+  font-size: 12px !important;
+  color: #495057 !important;
+}
+
+/* Hover effects for dropdowns and delete buttons */
+.dropdown-container {
+  position: relative;
+}
+
+
+.delete-button-container {
+  visibility: hidden;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete-icon {
+  border: none !important;
+  background: none !important;
+  padding: 0 !important;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--error-red);
+  transition: var(--transition-normal);
+}
+
+.delete-icon:hover {
+  background: none !important;
+  color: var(--error-red);
+  opacity: 0.8;
+}
+
+/* Dropdown styling */
+.track-project-dropdown {
+  width: 100%;
+  font-size: 14px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  background-color: white;
+}
+.track-project-dropdown {
+   overflow: hidden;
+    /* max-width: 30ch;  */
+}
+.track-project-dropdown .p-dropdown-label {
+  text-align: left;
+  padding: 0.5rem;
+  font-size: 14px;
+  white-space: nowrap !important; /* Prevent text wrapping */
+  overflow: hidden !important; /* Hide overflow text */
+  text-overflow: ellipsis !important; /* Add ellipsis for overflow */
+  max-width: 35ch; /* Approximate 20 characters; adjust as needed */
+}
+
+.track-project-dropdown .p-dropdown-panel {
+  z-index: 1000;
+}
+
+.dropdown-footer {
+  padding: 0.5rem;
+  border-top: 1px solid #ddd;
+  text-align: center;
+}
+
+/* Time input styling */
+.time-input-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.time-input {
+  width: 70px;
+  min-height: 1rem;
+  font-size: 14px;
+  text-align: center;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  /* padding: 0.25rem; */
+  background-color: transparent;
+}
+
+.time-display {
+  display: inline-block;
+  width: 70px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  padding: 0.25rem;
+}
+
+.time-display-placeholder {
+  color: #888;
+}
+
+/* Day view styling */
+.day-view {
+  background: var(--primary-bg);
+  border-radius: var(--radius-lg);
+}
+
+.time-log-form {
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  background: var(--primary-bg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.day-time-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.form-title {
+  margin: 0;
+  font-size: var(--font-lg);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+}
+
+.calendar-button {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-size: var(--font-sm);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--primary-bg);
+  color: var(--text-primary);
+  transition: var(--transition-normal);
+}
+
+.calendar-button:hover {
+  background: var(--hover-bg);
+}
+
+.form-group-flex {
+  display: flex;
+  gap: var(--gap-md);
+  flex-wrap: wrap;
+}
+
+.form-field {
+  margin-bottom: var(--spacing-md);
+}
+
+.form-label {
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+}
+
+.dropdown-full-width {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+.duration-input {
+  width: 100px;
+}
+
+.chips-full-width {
+  width: 100%;
+  border-radius: var(--radius-md);
+  font-size: var(--font-sm);
+}
+
+.attachment-dropzone {
+  border: 2px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  text-align: center;
+  background: var(--hover-bg);
+  cursor: pointer;
+  margin-bottom: var(--spacing-sm);
+  transition: var(--transition-normal);
+}
+
+.dropzone-active {
+  border-color: var(--primary-color);
+  background: var(--disabled-bg);
+}
+
+.dropzone-text {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+}
+
+.file-input {
+  display: none;
+}
+
+.uploaded-files {
+  margin-top: var(--spacing-sm);
+}
+
+.uploaded-files-title {
+  font-size: var(--font-sm);
+  margin: var(--spacing-sm) 0;
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+}
+
+.file-list {
+  padding-left: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-sm);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.file-name {
+  font-size: var(--font-sm);
+  color: var(--text-primary);
+}
+
+.delete-file-button {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-circle);
+  background: var(--primary-bg);
+  color: var(--error-red);
+  transition: var(--transition-normal);
+}
+
+.delete-file-button:hover {
+  background: var(--hover-bg);
+}
+
+/* Confirm dialog styling */
+.confirm-details {
+  background: var(--hover-bg);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.confirm-message {
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-sm);
+}
+
+.confirm-total {
+  font-weight: var(--font-medium);
+  margin: 0 0 var(--spacing-sm) 0;
+  font-size: var(--font-sm);
+}
+
+.confirm-project-list {
+  padding-left: var(--spacing-md);
+  margin: 0;
+}
+
+.confirm-project-item {
+  margin-bottom: var(--spacing-xs);
+  font-size: var(--font-sm);
+}
+
+/* Ensure dropdown panels appear above other elements */
+.track-project-dropdown .p-dropdown-panel {
+  z-index: 1000;
+}
+
+/* Ensure the DataTable container doesn't clip the dropdown */
+.timesheet-table .p-datatable-scrollable .p-datatable-wrapper {
+  overflow: visible !important;
+}
+
+/* Ensure the parent container doesn't clip the dropdown */
+.track-container,
+.timesheets-container,
+.card {
+  overflow: visible !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .toolbar-left,
+  .toolbar-right {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .form-group {
+    flex-direction: column;
+  }
+
+  .form-field {
+    min-width: auto;
+  }
+
+  .timesheet-table .p-datatable-thead > tr > th,
+  .timesheet-table .p-datatable-tbody > tr > td,
+  .timesheet-table .p-datatable-tfoot > tr > td {
+    padding: 4px !important;
+    font-size: 11px !important;
+  }
+
+  .time-input,
+  .time-display {
+    width: 60px;
+    font-size: 12px;
+  }
+}
+.timesheet-table .p-datatable-thead > tr > th {
+  background-color: #f8f9fa !important;
+  border: none !important;
+  padding: 12px 8px !important;
+  text-align: center !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  color: #6c757d !important;
+}
+
+.timesheet-table .p-datatable-tbody > tr > td {
+  border: none !important;
+  padding: 8px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  background-color: white !important;
+}
+
+/* .timesheet-table .p-datatable-tfoot > tr > td {
+  background-color: #f8f9fa !important;
+  border: none !important;
+  padding: 12px 8px !important;
+  text-align: center !important;
+  font-weight: 600 !important;
+  font-size: 12px !important;
+  color: #495057 !important;
+} */
+
+/* Cell-specific hover for dropdowns */
+/* Show dropdown arrow only on cell hover */
+.cell-hover-dropdown .p-dropdown-trigger {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.dropdown-container:hover .cell-hover-dropdown .p-dropdown-trigger {
+  opacity: 1;
+}
+.delete-button-container {
+  visibility: hidden;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.delete-button-container:hover,
+td:hover .delete-button-container {
+  visibility: visible;
+}
+.cell-hover-dropdown .p-dropdown-trigger {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Show dropdown trigger on cell hover */
+.dropdown-container:hover .cell-hover-dropdown .p-dropdown-trigger {
+  opacity: 1;
+}
+
+/* Keep dropdown content always visible */
+.cell-hover-dropdown {
+  opacity: 1;
+  transition: none;
+  pointer-events: auto;
+}
+.p-datatable .p-datatable-tbody > tr > .empty-column{
+  display: none;
+}
+.empty-column .td{
+  width: 0;
+}
+.timesheet-table .p-datatable-tbody > tr:hover .delete-button-container {
+  visibility: visible;
+}
+.time-input.enabled-cell {
+  background-color: #ffffff;
+  border: 1px solid #ced4da;
+}
+
+.time-input.disabled-cell {
+  background-color: #f0f0f0;
+  border: 1px solid #ced4da;
+  cursor: not-allowed;
+}
+
+.time-display.disabled-cell {
+  background-color: #f0f0f0;
+  border: 1px solid #ced4da;
+  padding: 0.25rem;
+  display: inline-block;
+  width: 70px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.day-header {
+  display: inline;
+}
+
+
+.p-fluid-dayview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem;
+}
+
+.p-field-dayview {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.p-field-dayview label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.p-field-dayview .p-dropdown,
+.p-field-dayview .p-inputtext,
+.p-field-dayview .p-chips,
+.p-field-dayview .p-inputmask {
+  width: 100%;
+}
+
+.p-fluid-dayview .file-upload-area {
+  margin-top: 0.5rem;
+}
+
+.p-fluid-dayview  .file-list {
+  margin-top: 0.5rem;
+}
+
+.p-fluid-dayview .file-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.dropdown-footer {
+  padding: 0.5rem;
+}
+
+.approved-cell {
+  background-color: #d4edda; /* light green */
+  color: #155724;
+  border-radius: 4px;
+  padding: 4px 6px;
+  display: inline-block;
+}
+
+.highlight-day-header {
+  color: #000; /* light blue header */
+  font-weight: bold;
+}
+
+.highlight-day-column .p-cell {
+  background-color: #f0f8ff; /* light blue cell background */
+}
+.rejected-entry {
+  border: 1px solid red !important;
+  box-shadow: 0 0 4px red;
+}
+.time-input-wrapper-with-icon {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  justify-content: center;
+}
+
+.time-edit-icon {
+  position: absolute;
+  left: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px !important;
+  /* height: 16px !important; */
+  min-width: 16px !important;
+  padding: 2px !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: none;
+  border-radius: 3px !important;
+  color: #6c757d !important;
+  font-size: 10px !important;
+  z-index: 15;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+}
+
+.time-edit-icon:hover {
+  color: #495057 !important;
+  background: rgba(255, 255, 255, 1) !important;
+  border-color: #adb5bd !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.time-edit-icon .pi {
+  font-size: 15px !important;
+  line-height: 1;
+}
+
+.time-input {
+  text-align: end;
+}
+
+/* Ensure the input doesn't interfere with icon positioning */
+.time-input-wrapper-with-icon .time-input {
+  position: relative;
+  z-index: 5;
+}
+
+/* Add this to your addDescModal.css file */
+.file-link {
+  display: flex;
+  align-items: center;
+  color: #2196F3;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.file-link:hover {
+  text-decoration: underline;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+
+
+
+
+

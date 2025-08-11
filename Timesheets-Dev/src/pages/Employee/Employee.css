@@ -1,0 +1,228 @@
+.employee-container {
+    padding: 1rem 1rem 0 1rem;
+  }
+  
+  .employee-container .employee-header {
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .employee-container .employee-header h2 {
+    margin: 0;
+    height: fit-content;
+  }
+  
+  .employee-container .employee-header .p-button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: #fff;
+  }
+  
+  .employee-content {
+    padding: 0.75rem;
+    padding-bottom: 0;
+
+  }
+  
+  .employee-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .employee-search {
+    flex: 1;
+  }
+  
+  .employee-sort {
+    width: 150px;
+  }
+  
+  .employee-filter-btn {
+    white-space: nowrap;
+  }
+  
+  .employee-pagination {
+    margin-top: 1rem;
+    margin-left: auto;
+    width: fit-content;
+    justify-content: flex-end;
+  }
+  
+  /* Dialog header padding */
+  .p-dialog .p-dialog-header {
+    padding: 1rem 1rem 0 1rem;
+  }
+  
+  /* Field spacing */
+  .p-field {
+    margin-top: 1.5em;
+  }
+  
+  /* Table header */
+  .employee-content .p-datatable .p-datatable-thead > tr > th {
+    font-size: 0.8em;
+    cursor: move;
+  }
+  
+  /* Table body */
+  .employee-content .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.75rem;
+    font-size: 0.75em;
+  }
+  
+  /* Pagination styling */
+  .employee-pagination .p-paginator-pages .p-paginator-page {
+    height: fit-content;
+  }
+  
+  .p-paginator .p-paginator-pages .p-paginator-page.p-highlight {
+    background: none;
+  }
+  
+  .p-paginator .p-paginator-pages .p-paginator-page:not(.p-highlight):hover {
+    background: none;
+  }
+  
+  .p-paginator .p-paginator-first,
+  .p-paginator .p-paginator-prev,
+  .p-paginator .p-paginator-next,
+  .p-paginator .p-paginator-last {
+    height: fit-content;
+  }
+  
+  .p-dropdown {
+    align-items: center;
+    height: fit-content;
+  }
+  
+  .p-datatable-wrapper {
+    border-radius: 0;
+  }
+  
+  /* Table rounded header and bottom */
+  .p-datatable.p-datatable-sm .p-datatable-header {
+    border-radius: 16px 16px 0 0;
+  }
+  
+  .p-datatable .p-paginator-bottom {
+    border-radius: 0 0 16px 16px;
+    padding-left: 0;
+    padding-top: 10px;
+    justify-content: flex-end;
+  }
+  
+  /* Editable cell reduction */
+  .p-datatable .p-editable-column.p-cell-editing {
+    height: auto !important;
+    padding: 0.25rem !important;
+    max-height: 40px !important;
+  }
+  
+  .p-datatable .p-editable-column.p-cell-editing input.p-inputtext {
+    height: 30px !important;
+    margin: 0 !important;
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.875rem !important;
+    line-height: 1 !important;
+  }
+  
+  .p-datatable .p-editable-column.p-cell-editing .p-column-title,
+  .p-datatable .p-editable-column.p-cell-editing label {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .p-datatable .p-editable-column.p-cell-editing .p-inputtext,
+  .p-datatable .p-editable-column.p-cell-editing .p-inputwrapper {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    display: block !important;
+  }
+  
+  /* Remove clear filter button */
+  .p-column-filter-clear-button {
+    display: none !important;
+  }
+  
+
+  
+  /* Toolbar padding */
+  .p-toolbar {
+    padding: 0.5rem;
+  }
+  
+  /* Column header cursor move */
+  .p-datatable .p-column-header {
+    cursor: move;
+  }
+
+  /* Hide sort icons by default */
+.p-datatable .p-datatable-thead > tr > th .p-sortable-column-icon {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Show sort icons on column header hover */
+.p-datatable .p-datatable-thead > tr > th:hover .p-sortable-column-icon {
+  opacity: 1;
+}
+
+/* Keep sort icon visible for actively sorted columns */
+.p-datatable .p-datatable-thead > tr > th.p-sortable-column-sorted .p-sortable-column-icon {
+  opacity: 1;
+}
+
+
+
+
+/* If you want to hide the filter row icons as well */
+ .p-datatable .p-filter-column .p-column-filter-menu-button {
+  display: none !important;
+}
+
+  
+  /* Override PrimeReact's default calendar popup styles */
+.p-column-filter .p-datepicker {
+  width: 300px !important;
+  height : 380px !important; /* Reduced width from 408px */
+  min-width: 40px ; /* Adjust min-width if needed */
+  font-size: 0.85rem/* Smaller font size for compactness */
+}
+
+/* Adjust the calendar's internal elements for smaller height */
+.p-datepicker .p-datepicker-header,
+.p-datepicker .p-datepicker-calendar {
+  padding: 0.3rem; /* Reduce padding to make it more compact */
+}
+
+/* Reduce the size of calendar cells */
+.p-datepicker .p-datepicker-calendar td {
+  padding: 0.08rem !important; /* Smaller cell padding */
+}
+
+/* Adjust the input field and icon for consistency */
+.custom-calendar .p-inputtext {
+  height: 30px !important; /* Match the input height */
+  font-size: 0.85rem !important; /* Smaller font for input */
+}
+
+.custom-calendar .p-calendar .p-button {
+  height: 30px !important; /* Match icon button height */
+  width: 30px !important; /* Match icon button width */
+}
+
+/* Ensure the calendar popup doesn't overflow */
+.p-datepicker .p-monthpicker,
+.p-datepicker .p-yearpicker {
+  max-height: 150px !important; /* Reduce height of month/year picker */
+}
+  .p-datepicker .p-datepicker-buttonbar{
+    padding : 0;
+  }
+

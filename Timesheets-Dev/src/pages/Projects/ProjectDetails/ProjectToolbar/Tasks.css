@@ -1,0 +1,186 @@
+/* Add these styles to your users.css file */
+
+/* Status badge styling */
+.status-badge {
+    padding: 0.25rem 0.5rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    display: inline-block;
+  }
+
+  /* .p-inputtext{
+
+    width: 100% !important;
+  } */
+  .status-active {
+    background-color: #DCFCE7;
+    color: #16A34A;
+  }
+  
+  .status-inactive {
+    background-color: #FEE2E2;
+    color: #DC2626;
+  }
+  
+  .status-pending {
+    background-color: #FEF3C7;
+    color: #D97706;
+  }
+  
+  .status-archived {
+    background-color: #DBEAFE;
+    color: #2563EB;
+  }
+  
+  /* List view styling */
+  .user-list-view {
+    /* background-color: #FFFFFF; */
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .user-list-item {
+    transition: background-color 0.2s;
+  }
+  
+  .user-list-item:hover {
+    background-color: #F8F9FA;
+  }
+  .user-list-items{
+    border-radius: 6px;
+  }
+  .user-list-item:last-child {
+    border-bottom: none !important;
+  }
+  
+  /* .p-selectbutton .p-button.p-highlight {
+    background-color: #6366F1;
+    border-color: #6366F1;
+  } */
+  /* .p-fluid .p-inputtext {
+    width: 100%;
+} */
+/* Table sizing for days view */
+.custom-calendar .p-datepicker table {
+  width: 100% !important;
+}
+.p-inputtext .p-component{
+  width: 100% !important;
+}
+/* Header adjustments */
+.custom-calendar .p-datepicker-header {
+  padding: 0.3em !important;
+}
+
+/* Day cell adjustments */
+.custom-calendar .p-datepicker td {
+  padding: 0.1em !important;
+}
+
+.custom-calendar .p-datepicker td > span {
+  width: 2em !important;
+  height: 2em !important;
+}
+
+/* Month picker adjustments */
+.custom-calendar .p-monthpicker {
+  width: 100% !important;
+}
+
+.custom-calendar .p-monthpicker-month {
+  width: 33.3% !important;
+  padding: 0.3em !important;
+}
+
+/* Year picker adjustments */
+.custom-calendar .p-yearpicker {
+  width: 100% !important;
+}
+
+.custom-calendar .p-yearpicker-year {
+  width: 33.3% !important;
+  padding: 0.3em !important;
+}
+
+.completed-row {
+  background-color: #f0fdf4 !important;
+}
+
+.task-content.p-datatable .p-datatable-tbody > tr.completed-row > td {
+  background-color: #f0fdf4 !important;
+  /* Explicitly set the same padding as other rows to prevent expansion */
+  padding: 0.5rem 0.5rem !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+  line-height: inherit !important;
+}
+
+/* Ensure ALL table cells have consistent dimensions */
+.p-datatable .p-datatable-tbody > tr > td {
+  /* //padding: 0.5rem 0.5rem !important; */
+  height: auto !important;
+  transition: none !important;
+  box-sizing: border-box !important;
+  line-height: inherit !important;
+  /* text-align: center; */
+}
+
+/* Preserve cell editing behavior */
+.p-datatable .p-datatable-tbody > tr > td.p-cell-editing {
+  padding: 0 !important;
+  overflow: visible;
+}
+/* Add these styles to your Tasks.css file */
+
+.user-lists-item {
+  transition: background-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.user-lists-item .flex {
+  width: 100%;
+}
+
+/* Fix for button size consistency */
+.user-lists-item .p-button-rounded {
+  width: 2rem !important;
+  height: 2rem !important;
+  min-width: 2rem !important;
+  padding: 0.25rem !important;
+}
+
+/* Fix for tag size consistency */
+.user-lists-item .p-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 1.5rem;
+}
+/* .user-lists-item .p-checkbox .p-checkbox-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  margin-top: 5px;
+} */
+/* Force consistent layout in flex containers */
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+/* Make sure all items inside flex can be properly sized */
+.flex > * {
+  flex-shrink: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Ensure action buttons don't resize */
+.flex .p-button {
+  flex-shrink: 0;
+}
+
+/* Ensure checkboxes don't resize */
+.user-list-items .p-checkbox {
+  flex-shrink: 0;
+}
+

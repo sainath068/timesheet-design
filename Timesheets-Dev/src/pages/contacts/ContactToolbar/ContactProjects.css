@@ -1,0 +1,280 @@
+/* .projects-container {
+    padding: 1rem 1rem 0 1rem;
+  } */
+  
+  .projects-container .card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+  }
+  
+  .projects-container h2 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+    color: var(--text-color);
+  }
+  
+  .projects-container p {
+    margin: 0 0 1rem 0;
+    color: var(--text-color-secondary);
+  }
+  
+  /* Toolbar styling */
+  .projects-container .p-toolbar {
+    padding: 0.5rem;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    margin-bottom: 0.5rem;
+  }
+  
+  .projects-container .p-toolbar .p-button {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 6px;
+  }
+  
+  /* Table styling */
+  .projects-container .p-datatable {
+    font-size: 0.875rem;
+  }
+  
+  .projects-container .p-datatable .p-datatable-thead > tr > th {
+    font-size: 0.8em;
+    font-weight: 600;
+    background-color: #f8f9fa;
+    color: var(--text-color);
+    padding: 0.75rem;
+    cursor: move;
+  }
+  
+  .projects-container .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.75rem;
+    font-size: 0.875em;
+    border-color: #f0f0f0;
+  }
+  
+  .projects-container .p-datatable .p-datatable-tbody > tr:hover {
+    background-color: #f8f9fa;
+  }
+  
+  /* Status tag styling */
+  .projects-container .p-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-radius: 4px;
+  }
+  
+  .projects-container .p-tag-success {
+    background-color: #d4edda;
+    color: #155724;
+  }
+  
+  .projects-container .p-tag-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+  }
+  
+  .projects-container .p-tag-warning {
+    background-color: #fff3cd;
+    color: #856404;
+  }
+  
+  .projects-container .p-tag-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+  }
+  
+  .projects-container .p-tag-secondary {
+    background-color: #e2e3e5;
+    color: #383d41;
+  }
+  
+  .projects-container .p-tag-default {
+    background-color: #f8f9fa;
+    color: #495057;
+  }
+  
+  /* Datatable wrapper */
+  .p-datatable-wrapper {
+    border-radius: 0;
+    overflow: hidden;
+  }
+  
+  /* Table rounded header and bottom */
+  .p-datatable.p-datatable-sm .p-datatable-header {
+    border-radius: 8px 8px 0 0;
+    padding: 0.75rem;
+  }
+  
+  .p-datatable .p-paginator-bottom {
+    border-radius: 0 0 8px 8px;
+    padding: 0.5rem;
+    justify-content: flex-end;
+  }
+  
+  /* Editable cell styles */
+  .p-datatable .p-editable-column.p-cell-editing {
+    height: auto !important;
+    padding: 0.25rem !important;
+    max-height: 40px !important;
+  }
+  
+  .p-datatable .p-editable-column.p-cell-editing input.p-inputtext {
+    height: 30px !important;
+    margin: 0 !important;
+    padding: 0.25rem 0.5rem !important;
+    font-size: 0.875rem !important;
+    line-height: 1 !important;
+  }
+  
+  .p-datatable .p-editable-column.p-cell-editing .p-column-title,
+  .p-datatable .p-editable-column.p-cell-editing label {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .p-datatable .p-editable-column.p-cell-editing .p-inputtext,
+  .p-datatable .p-editable-column.p-cell-editing .p-inputwrapper {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    display: block !important;
+  }
+  
+  /* Column filter styles */
+  .p-column-filter-clear-button {
+    display: none !important;
+  }
+  
+  .p-column-filter {
+    width: 100%;
+  }
+  
+  .p-column-filter .p-inputtext,
+  .p-column-filter .p-dropdown {
+    width: 100%;
+    font-size: 0.75rem;
+  }
+  
+  /* Checkbox styling */
+  /* .p-checkbox .p-checkbox-box {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+  } */
+  
+  /* Column header */
+  .p-datatable .p-column-header {
+    cursor: move;
+  }
+  
+  /* Pagination styling */
+  .p-paginator {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+  }
+  
+  .p-paginator .p-paginator-pages .p-paginator-page {
+    height: 2rem;
+    width: 2rem;
+    margin: 0 0.1rem;
+  }
+  
+  
+  
+  .p-paginator .p-paginator-first,
+  .p-paginator .p-paginator-prev,
+  .p-paginator .p-paginator-next,
+  .p-paginator .p-paginator-last {
+    height: 2rem;
+    width: 2rem;
+  }
+  
+  /* MultiSelect sizing */
+  .contactProject.p-multiselect {
+    max-width: 15rem;
+    font-size: 0.875rem;
+  }
+  
+  .p-multiselect-panel .p-multiselect-items {
+    padding: 0.5rem;
+  }
+  
+  .p-multiselect-panel .p-multiselect-item {
+    padding: 0.5rem;
+    font-size: 0.875rem;
+  }
+  
+  /* Toast styling */
+  .p-toast .p-toast-message {
+    border-radius: 8px;
+  }
+  
+  .p-toast .p-toast-message-content {
+    padding: 0.75rem;
+  }
+
+  /* Override toast container */
+  
+/* .p-toast {
+  position: fixed !important;
+  top: 20px !important;
+  right: 20px !important;
+  z-index: 10000 !important;
+} */
+
+  
+  /* Context Menu styling */
+  .p-contextmenu {
+    padding: 0.25rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .p-contextmenu .p-menuitem-link {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+  }
+  
+  .p-contextmenu .p-menuitem-icon {
+    margin-right: 0.5rem;
+  }
+  
+  /* Modal/Dialog styles */
+  .p-dialog .p-dialog-header {
+    padding: 1rem 1.5rem 0.5rem;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+  }
+  
+  .p-dialog .p-dialog-content {
+    padding: 0 1.5rem 0;
+  }
+  
+  .p-dialog .p-dialog-footer {
+    padding: 1rem 1.5rem;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+  }
+  
+  /* Responsive adjustments */
+  @media screen and (max-width: 768px) {
+    .projects-container {
+      padding: 0.5rem 0.5rem 0 0.5rem;
+    }
+    
+    .projects-container .p-toolbar {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    
+    .projects-container .p-toolbar .p-button {
+      margin-bottom: 0.5rem;
+    }
+  }

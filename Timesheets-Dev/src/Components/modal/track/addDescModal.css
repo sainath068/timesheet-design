@@ -1,0 +1,98 @@
+.time-entry-edit-modal .p-dialog-content {
+  padding: 1.5rem 2rem;
+}
+
+.modal-content {
+  width: 100%;
+}
+
+.modal-content.drag-over {
+  border: 2px dashed #007ad9;
+  background-color: #f0f8ff;
+}
+
+.p-fluid-modal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.p-field-modal {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.p-field-modal:nth-child(3),
+.p-field-modal:nth-child(4),
+.p-field-modal:nth-child(5),
+.p-field-modal:nth-child(6),
+.p-field-modal:nth-child(7) {
+  flex: 1 1 100%;
+}
+
+.p-field-modal label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #495057;
+}
+
+.p-field-modal .p-dropdown,
+.p-field-modal .p-inputtext,
+.p-field-modal .p-chips,
+.p-field-modal .p-inputmask {
+  width: 100%;
+}
+
+.file-upload-area {
+  margin-top: 0.5rem;
+}
+
+.file-list {
+  margin-top: 0.5rem;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  background-color: #f8f9fa;
+}
+
+.modal-footer {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #dee2e6;
+}
+
+/* Add this to your addDescModal.css file */
+.file-link {
+  display: flex;
+  align-items: center;
+  color: #2196F3;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.file-link:hover {
+  text-decoration: underline;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid #f0f0f0;
+}

@@ -1,0 +1,366 @@
+/* Container for the entire component */
+.table-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  /* margin: 1rem; */
+}
+
+/* Card container for the table */
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Main table styling */
+.main-table {
+  width: 100%;
+}
+
+/* Table header styling */
+.p-datatable .p-datatable-thead > tr > th {
+  font-weight: 600;
+  font-size: 0.8em;
+  padding: 0.5rem 0.5rem;
+  border-bottom: 1px solid #d1d5db;
+}
+
+/* Table row hover effect */
+.p-datatable .p-datatable-tbody > tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Table cell styling */
+.p-datatable .p-datatable-tbody > tr > td {
+  padding: 0.5rem 0.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+  font-weight: 500;
+  font-size: 0.9em;
+}
+
+/* Paginator styling */
+.p-datatable .p-paginator {
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  padding: 0.5rem 1rem;
+  margin: 0px;
+}
+
+.p-datatable .p-paginator .p-paginator-pages .p-paginator-page {
+  margin: 0 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50%;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.p-datatable .p-paginator .p-paginator-pages .p-paginator-page:hover {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+}
+
+/* Checkbox column header */
+.p-datatable .p-datatable-thead > tr > th:first-child {
+  width: 36px;
+}
+
+.p-datatable .p-datatable-thead > tr > th:first-child .p-column-title {
+  display: none;
+}
+
+/* Button styling for expand and action icons */
+/* .expand-button {
+  border-radius: 50%;
+  height: 3rem;
+  width: 3rem;
+  padding: 0.5rem 0;
+  margin: 0.5rem 0.2rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+} */
+
+/* .expand-button:hover {
+  background-color: #1e40af;
+} */
+
+/* Action button (e.g., View Details) */
+.action-button {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Username container */
+.username-container {
+  display: flex;
+  align-items: center;
+}
+
+.username {
+  margin-left: 0.5rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Actions container */
+.actions-container {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+/* Child table container */
+.child-table-container {
+  background-color: #f9fafb;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+}
+
+/* Child table styling */
+.child-table {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+/* Status badge styling */
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.status-pending {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.status-approved {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.status-default {
+  background-color: #e5e7eb;
+  color: #4b5563;
+}
+
+/* Highlighted (selected) row */
+.p-datatable .p-datatable-tbody > tr.p-highlight {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+}
+
+
+.error-text {
+  text-align: center;
+  color: #dc2626;
+  font-size: 1rem;
+  list-style-type: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .p-datatable .p-datatable-thead > tr > th,
+  .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.5rem;
+    font-size: 0.85em;
+  }
+
+  .expand-button {
+    height: 2.5rem;
+    width: 2.5rem;
+    padding: 0.25rem 0;
+  }
+}
+
+/* Button styling for expand and action icons */
+.expand-button {
+  border-radius: 50%;
+  height: 1.5rem; /* Reduced from 3rem to fit better within table rows */
+  width: 1.5rem;  /* Reduced from 3rem */
+  padding: 0.25rem; /* Adjusted padding for smaller size */
+  margin: 0.2rem; /* Reduced margin to avoid excessive spacing */
+  /* background-color: #2563eb;
+  color: #ffffff; */
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .expand-button:hover {
+  background-color: #1e40af;
+} */
+
+/* Ensure the icon inside the button scales appropriately */
+.expand-button i {
+  font-size: 0.8rem; /* Adjust the icon size to fit the smaller button */
+}
+
+/* Action button (e.g., View Details) */
+.action-button {
+  background-color: #2563eb;
+  color: #ffffff;
+  height: 1.5rem; /* Match the expand-button size */
+  width: 1.5rem;
+  padding: 0.25rem;
+  margin: 0.2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-button i {
+  font-size: 0.8rem; /* Adjust the icon size */
+}
+
+/* Username container */
+.username-container {
+  display: flex;
+  align-items: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .expand-button, .action-button {
+    height: 1.25rem; /* Slightly smaller for mobile */
+    width: 1.25rem;
+    padding: 0.2rem;
+  }
+
+  .expand-button i, .action-button i {
+    font-size: 0.7rem; /* Adjust icon size for mobile */
+  }
+}
+
+.p-overlaypanel .p-overlaypanel-content
+{
+  padding :0.5rem;
+}
+
+
+
+
+
+
+
+/* First level - User table rows (light blue) */
+ /* .main-table .p-datatable-tbody > tr > td {
+  background-color: #b6cbd8;
+  border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+  font-weight: 500;
+  font-size: 0.9em;
+  padding: 0.5rem 0.5rem;
+}
+
+.main-table .p-datatable-tbody > tr:hover > td {
+  background-color: #e0f2fe;
+}  */
+
+/* Second level - Date table rows (light green) */
+/*.date-table .p-datatable-tbody > tr > td {
+  background-color:#c8ede0; #f0fdf4;  Very light green */
+  /* border-bottom: 1px solid #e5e7eb;
+  color: #4b5563;
+  font-weight: 500;
+  font-size: 0.9em;
+  padding: 0.5rem 0.5rem; 
+}*/
+
+
+
+/* Third level - Task table rows (light orange) */
+/*.task-table .p-datatable-tbody > tr > td {
+  background-color: #f7e1ba;
+}*/
+
+
+
+
+
+
+
+
+
+
+
+/* .main-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #f0fdfa;
+}
+.date-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #ccfbf1;
+}
+.task-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #99f6e4;
+} */
+
+/* .main-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #d8ebff;
+}
+.date-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #c4e1fe;
+}
+.task-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #b0d7fd;
+} */
+
+.main-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #F0F8FF;
+}
+.date-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #E6F0FA;
+}
+.task-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #DDEEFF;
+}
+
+
+/* .main-table.p-datatable .p-datatable-thead > tr > th {
+  background-color:#E3F2FD;
+}
+.date-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #BBDEFB;
+}
+.task-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: #90CAF9;
+}  */
+
+
+
+/* .main-table.p-datatable .p-datatable-thead > tr > th {
+  background-color:rgba(176, 215, 253, 0.25);
+}
+.date-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: rgba(176, 215, 253, 0.50);
+}
+.task-table.p-datatable .p-datatable-thead > tr > th {
+  background-color: rgba(176, 215, 253, 0.75);
+}  */
+
+
+/* .main-table .p-datatable-tbody > tr > td {
+  background-color: #F0F8FF;
+}
+.date-table .p-datatable-tbody > tr > td {
+  background-color:#E6F0FA;
+}
+.task-table .p-datatable-tbody > tr > td {
+  background-color: #DDEEFF;
+} */

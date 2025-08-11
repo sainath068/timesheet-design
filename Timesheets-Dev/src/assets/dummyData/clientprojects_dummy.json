@@ -1,0 +1,138 @@
+[
+    {
+      "projectID": "PROJ001",
+      "clientID": "CLIENT001",
+      "name": "Website Redesign",
+      "startDate": "2023-09-01",
+      "endDate": "2023-12-31",
+      "status": "In Progress",
+      "assignedTo": "John Doe"
+    },
+    {
+      "projectID": "PROJ002",
+      "clientID": "CLIENT001",
+      "name": "Mobile App Development",
+      "startDate": "2023-10-15",
+      "endDate": "2024-05-15",
+      "status": "Completed",
+      "assignedTo": "Jane Smith"
+    },
+    {
+      "projectID": "PROJ003",
+      "clientID": "CLIENT001",
+      "name": "E-commerce Platform",
+      "startDate": "2023-06-20",
+      "endDate": "2024-06-20",
+      "status": "In Progress",
+      "assignedTo": "Michael Brown"
+    },
+    {
+      "projectID": "PROJ004",
+      "clientID": "CLIENT001",
+      "name": "CRM System Integration",
+      "startDate": "2024-01-05",
+      "endDate": "2024-08-05",
+      "status": "Pending",
+      "assignedTo": "Lisa White"
+    },
+    {
+      "projectID": "PROJ005",
+      "clientID": "CLIENT001",
+      "name": "Digital Marketing Campaign",
+      "startDate": "2024-02-10",
+      "endDate": "2024-04-10",
+      "status": "Completed",
+      "assignedTo": "David Green"
+    },
+    {
+      "projectID": "PROJ006",
+      "clientID": "CLIENT002",
+      "name": "SEO Optimization",
+      "startDate": "2023-11-01",
+      "endDate": "2024-02-01",
+      "status": "In Progress",
+      "assignedTo": "Sarah Lee"
+    },
+    {
+      "projectID": "PROJ007",
+      "clientID": "CLIENT002",
+      "name": "Brand Identity Design",
+      "startDate": "2023-07-10",
+      "endDate": "2023-12-15",
+      "status": "Archived",
+      "assignedTo": "James Turner"
+    },
+    {
+      "projectID": "PROJ008",
+      "clientID": "CLIENT002",
+      "name": "Cloud Infrastructure Setup",
+      "startDate": "2023-09-01",
+      "endDate": "2024-06-01",
+      "status": "In Progress",
+      "assignedTo": "Emma Harris"
+    },
+    {
+      "projectID": "PROJ009",
+      "clientID": "CLIENT002",
+      "name": "Data Migration",
+      "startDate": "2024-04-15",
+      "endDate": "2024-10-15",
+      "status": "Pending",
+      "assignedTo": "Oliver King"
+    },
+    {
+      "projectID": "PROJ010",
+      "clientID": "CLIENT002",
+      "name": "Software Development",
+      "startDate": "2024-06-05",
+      "endDate": "2025-06-05",
+      "status": "Pending",
+      "assignedTo": "Sophia Moore"
+    },
+    {
+      "projectID": "PROJ011",
+      "clientID": "CLIENT003",
+      "name": "System Automation",
+      "startDate": "2023-12-01",
+      "endDate": "2024-04-01",
+      "status": "In Progress",
+      "assignedTo": "William Scott"
+    },
+    {
+      "projectID": "PROJ012",
+      "clientID": "CLIENT003",
+      "name": "Website Redesign",
+      "startDate": "2024-02-01",
+      "endDate": "2024-09-01",
+      "status": "Archived",
+      "assignedTo": "Olivia Adams"
+    },
+    {
+      "projectID": "PROJ013",
+      "clientID": "CLIENT003",
+      "name": "UX/UI Redesign",
+      "startDate": "2023-10-10",
+      "endDate": "2024-01-10",
+      "status": "In Progress",
+      "assignedTo": "Lucas Martinez"
+    },
+    {
+      "projectID": "PROJ014",
+      "clientID": "CLIENT003",
+      "name": "Product Launch Strategy",
+      "startDate": "2023-08-15",
+      "endDate": "2024-04-15",
+      "status": "Completed",
+      "assignedTo": "Ethan Wilson"
+    },
+    {
+      "projectID": "PROJ015",
+      "clientID": "CLIENT003",
+      "name": "API Development",
+      "startDate": "2024-05-01",
+      "endDate": "2025-05-01",
+      "status": "In Progress",
+      "assignedTo": "Mia Taylor"
+    }
+  ]
+  

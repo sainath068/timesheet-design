@@ -1,0 +1,27 @@
+{
+  "short_name": "Timesheets",
+  "name": "Timesheets - Time Tracking App",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F62FE",
+  "background_color": "#ffffff",
+  "description": "Timesheets is a modern app to track time, log work, and manage productivity effortlessly."
+}

@@ -1,0 +1,33 @@
+/* src/components/Layout/DefaultLayout.css */
+
+.layout-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto 1fr 1fr 1fr 1fr;
+  gap: 8px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.nav-area {
+  grid-column: 1 / span 5;
+  grid-row: 1;
+  z-index: 50;
+}
+
+.sidebar-area {
+  grid-column: 1;
+  grid-row: 2 / span 4;
+}
+
+.main-area {
+  grid-column: 2 / span 4;
+  grid-row: 2 / span 4;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 1.5rem;
+  overflow-y: auto;
+  border-top: 1px solid;
+  border-left: 1px solid;
+  border-top-right-radius: 0;
+}

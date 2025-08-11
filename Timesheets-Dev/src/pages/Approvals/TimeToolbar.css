@@ -1,0 +1,19 @@
+.p-dropdown-item, .p-dropdown-label {
+  text-transform: capitalize;
+  
+}
+
+
+
+@media screen and (max-width: 768px) {
+     .left-toolbar-timetoolbar{ 
+        flex-direction: column;
+        
+     }
+     .week-dropdown{
+        width: 100%;
+     }
+    }
+
+    
+  

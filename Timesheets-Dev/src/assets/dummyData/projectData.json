@@ -1,0 +1,20 @@
+[
+    {
+      "projectID": "1",
+      "name": "Project A",
+      "clientName": "Client 1",
+      "contactName": "Contact 1",
+      "status": "In Progress",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "members": [
+        { "id": "1", "name": "Member 1" },
+        { "id": "2", "name": "Member 2" }
+      ],
+      "tasks": [
+        { "id": "1", "name": "Task 1" },
+        { "id": "2", "name": "Task 2" }
+      ]
+    }
+  ]
+  

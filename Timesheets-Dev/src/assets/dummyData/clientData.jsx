@@ -1,0 +1,22 @@
+const dummyData = [
+    { id: '#CUS001', name: 'John Smith', email: 'john@example.com', address: '123 Business Ave, New York, NY 10001', phone: '+1 (555) 123-4567', created: 'Jan 15, 2025' },
+    { id: '#CUS002', name: 'Sarah Johnson', email: 'sarah@example.com', address: '456 Tech Street, San Francisco, CA 94105', phone: '+1 (555) 987-6543', created: 'Jan 10, 2025' },
+    { id: '#CUS003', name: 'Michael Brown', email: 'michael@example.com', address: '789 Elm St, Austin, TX 73301', phone: '+1 (555) 321-7654', created: 'Jan 8, 2025' },
+    { id: '#CUS004', name: 'Emily Davis', email: 'emily@example.com', address: '654 Maple Dr, Seattle, WA 98101', phone: '+1 (555) 234-8765', created: 'Jan 9, 2025' },
+    { id: '#CUS005', name: 'David Wilson', email: 'david@example.com', address: '987 Pine Ln, Denver, CO 80202', phone: '+1 (555) 765-4321', created: 'Jan 11, 2025' },
+    { id: '#CUS006', name: 'Olivia Martinez', email: 'olivia@example.com', address: '432 Oak Rd, Miami, FL 33101', phone: '+1 (555) 876-5432', created: 'Jan 12, 2025' },
+    { id: '#CUS007', name: 'James Anderson', email: 'james@example.com', address: '321 Birch Blvd, Boston, MA 02101', phone: '+1 (555) 987-1234', created: 'Jan 13, 2025' },
+    { id: '#CUS008', name: 'Sophia Thomas', email: 'sophia@example.com', address: '111 Spruce Ave, Portland, OR 97201', phone: '+1 (555) 321-6547', created: 'Jan 14, 2025' },
+    { id: '#CUS009', name: 'Daniel Jackson', email: 'daniel@example.com', address: '222 Redwood St, Chicago, IL 60601', phone: '+1 (555) 444-5555', created: 'Jan 16, 2025' },
+    { id: '#CUS010', name: 'Ava White', email: 'ava@example.com', address: '333 Sycamore Ct, Atlanta, GA 30301', phone: '+1 (555) 111-2222', created: 'Jan 17, 2025' },
+    { id: '#CUS011', name: 'Liam Harris', email: 'liam@example.com', address: '444 Fir St, Phoenix, AZ 85001', phone: '+1 (555) 666-7777', created: 'Jan 18, 2025' },
+    { id: '#CUS012', name: 'Isabella Clark', email: 'isabella@example.com', address: '555 Magnolia Blvd, Raleigh, NC 27601', phone: '+1 (555) 888-9999', created: 'Jan 19, 2025' },
+    { id: '#CUS013', name: 'Noah Lewis', email: 'noah@example.com', address: '666 Cherry Ln, Dallas, TX 75201', phone: '+1 (555) 222-3333', created: 'Jan 20, 2025' },
+    { id: '#CUS014', name: 'Mia Robinson', email: 'mia@example.com', address: '777 Walnut Rd, Tampa, FL 33601', phone: '+1 (555) 333-4444', created: 'Jan 21, 2025' },
+    { id: '#CUS015', name: 'Ethan Walker', email: 'ethan@example.com', address: '888 Palm Ave, Las Vegas, NV 89101', phone: '+1 (555) 444-5556', created: 'Jan 22, 2025' },
+    { id: '#CUS016', name: 'Charlotte Young', email: 'charlotte@example.com', address: '999 Cedar St, Minneapolis, MN 55401', phone: '+1 (555) 555-6666', created: 'Jan 23, 2025' },
+    { id: '#CUS017', name: 'Benjamin Hall', email: 'benjamin@example.com', address: '1010 Ash Dr, Kansas City, MO 64101', phone: '+1 (555) 777-8888', created: 'Jan 24, 2025' },
+    { id: '#CUS018', name: 'Amelia Allen', email: 'amelia@example.com', address: '1111 Beech St, Columbus, OH 43001', phone: '+1 (555) 999-0000', created: 'Jan 25, 2025' },
+    { id: '#CUS019', name: 'Lucas Scott', email: 'lucas@example.com', address: '1212 Chestnut Rd, Nashville, TN 37201', phone: '+1 (555) 123-7890', created: 'Jan 26, 2025' },
+    { id: '#CUS020', name: 'Harper Adams', email: 'harper@example.com', address: '1313 Hickory Ln, Charlotte, NC 28201', phone: '+1 (555) 321-9870', created: 'Jan 27, 2025' }
+  ];

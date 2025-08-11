@@ -1,0 +1,83 @@
+.p-accordion .p-accordion-tab .p-panel-content {
+  overflow: hidden;
+}
+.p-accordion .p-accordion-tab .p-panel-content {
+  max-height: 1000px;
+}
+.p-accordion .p-panel-closed .p-panel-content {
+  max-height: 0;
+  padding: 0 !important;
+}
+.custom-outer-border {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+  /* padding: 0.5rem; */
+}
+.p-datatable .p-datatable-thead > tr > th:first-child{
+  
+}
+/* Remove internal gridlines if any are applied by default or inherited */
+/* .custom-outer-border .p-datatable-thead > tr > th, */
+.custom-outer-border .p-datatable-tbody > td {
+  border: none !important;
+}
+.p-accordion .p-accordion-header-link {
+  transition: background-color 0.3s ease;
+}
+.p-accordion .p-accordion-header-link:hover {
+  background-color: #f4f4f5 !important;
+  transition: none;
+}
+.p-datatable .p-datatable-thead > tr > th {
+  text-align: left;
+  padding: 0.5rem 1rem;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+.custom-outer-border.p-datatable .p-datatable-tbody > tr > td {
+  padding: 0.5rem 1rem;
+}
+.p-datatable .p-datatable-tbody > tr .actions-container {
+  display: none;
+}
+.p-datatable .p-datatable-tbody > tr:hover .actions-container {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: none;
+}
+
+.loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Ensure it overlays other content */
+}
+
+.loading-content {
+  text-align: center;
+}
+
+.loading-text {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #333;
+  font-family: "Roboto", sans-serif;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  font-size: 14px; /* Adjust as needed */
+  font-family: "Roboto", sans-serif; /* Specify your preferred font */
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  font-size: 14px; /* Adjust as needed */
+  font-family: "Roboto", sans-serif; /* Specify your preferred font */
+}
